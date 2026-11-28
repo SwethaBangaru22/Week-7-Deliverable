@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnpm-store/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# builds
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# local claude settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
