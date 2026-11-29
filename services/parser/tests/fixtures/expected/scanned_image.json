@@ -1,0 +1,13 @@
+{
+  "id": "scanned_image",
+  "needs_ocr": true,
+  "name": null,
+  "email": null,
+  "phone": null,
+  "location": null,
+  "skills": [],
+  "experience": [],
+  "education": [],
+  "total_years": null,
+  "sections_present": []
+}

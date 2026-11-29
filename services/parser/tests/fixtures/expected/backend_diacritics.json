@@ -1,0 +1,51 @@
+{
+  "id": "backend_diacritics",
+  "needs_ocr": false,
+  "name": "Zoë Müller-García",
+  "email": "zoe.mueller@example.com",
+  "phone": "+1 (512) 555-0187",
+  "location": "Austin, TX",
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "MySQL",
+    "MongoDB",
+    "SQL",
+    "Kafka",
+    "Docker",
+    "Kubernetes",
+    "Azure",
+    "Linux",
+    "Git"
+  ],
+  "experience": [
+    {
+      "title": "Senior Java Developer",
+      "company": "Tidewater Systems",
+      "start": "2022-01",
+      "end": null
+    },
+    {
+      "title": "Java Developer",
+      "company": "Orchard Bank",
+      "start": "2018-01",
+      "end": "2021-12"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Software Engineering",
+      "institution": "Technical University of Munich",
+      "year": "2017"
+    }
+  ],
+  "total_years": 8.9,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills"
+  ]
+}

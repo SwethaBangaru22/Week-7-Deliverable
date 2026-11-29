@@ -7,10 +7,16 @@ dependencies = [
     "fastapi>=0.120",
     "uvicorn[standard]>=0.38",
     "pydantic-settings>=2.11",
+    "httpx2>=2.16",            # fetches resume PDFs from Blob URLs
+    "pymupdf==2.2",            # primary PDF text extraction
+    "pdfplumber==0.11.11",     # fallback extraction for odd layouts
+    "spacy==3.8.18",           # EntityRuler over the skills gazetteer (blank "en", no model download)
+    "gliner==0.2.30",          # zero-shot NER (person, title, org, degree, ...)
+    "sentence-transformers==6.3.0",
+    "torch==2.15.0",
 ]
 
 [project.optional-dependencies]
-# Phase 2 adds the NLP stack: gliner, spacy, sentence-transformers, pymupdf, pdfplumber.
 dev = [
     "pytest>=8.4",
     "httpx2>=2.16",
@@ -26,3 +32,6 @@ include = ["app*"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+markers = [
+    "models: loads GLiNER / sentence-transformers weights (slow; downloads on first run). Skip with -m 'not models'.",
+]

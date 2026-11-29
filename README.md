@@ -11,8 +11,9 @@ Agentic hiring pipeline (W07 Portfolio P4):
 | Phase | Scope | State |
 |---|---|---|
 | 1 Scaffold | Monorepo, Next.js + Clerk (orgs), Drizzle schema + migrations, Inngest wiring, parser service shell | ✅ done |
-| 2 Parser | PDF extract, GLiNER/spaCy NER, bge-small embeddings | next |
-| 3–7 | Scoring, kanban dashboard, outreach, calendar, deploy | planned |
+| 2 Parser | PDF extract (2-column aware), GLiNER NER, 1,168-skill gazetteer, date math, bge-small embeddings, SSRF-safe fetch | ✅ done |
+| 3 Jobs + scoring | JD create/embed, scoring agent, ranked list | next |
+| 4–7 | Kanban dashboard, outreach, calendar, deploy | planned |
 
 ## Layout
 
@@ -64,7 +65,9 @@ curl -X POST localhost:8288/e/dev -H 'content-type: application/json' \
 
 ```bash
 pnpm typecheck && pnpm lint && pnpm test   # web: tsc, eslint, vitest (PGlite in-memory)
-pnpm test:parser                           # parser: pytest
+pnpm test:parser                           # parser: pytest (all, incl. model tests ~1 min)
+pnpm test:parser -m "not models"           # parser: fast subset, no model weights
+node scripts/parser.mjs tests.eval_parser  # per-resume / per-field accuracy report
 ```
 
 ## Versions and deviations from the brief

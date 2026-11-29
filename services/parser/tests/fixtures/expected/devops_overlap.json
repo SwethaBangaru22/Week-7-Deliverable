@@ -1,0 +1,55 @@
+{
+  "id": "devops_overlap",
+  "needs_ocr": false,
+  "name": "Kwame Asante",
+  "email": "kwame.asante@example.com",
+  "phone": "720-555-0123",
+  "location": "Denver, CO",
+  "skills": [
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "Azure",
+    "Linux",
+    "CI/CD",
+    "Git",
+    "Python"
+  ],
+  "experience": [
+    {
+      "title": "DevOps Engineer",
+      "company": "Ironclad Cloud",
+      "start": "2021-03",
+      "end": null
+    },
+    {
+      "title": "Site Reliability Engineer (Contract)",
+      "company": "Pinecrest Labs",
+      "start": "2020-01",
+      "end": "2021-08"
+    },
+    {
+      "title": "Systems Administrator",
+      "company": "Valley Credit Union",
+      "start": "2016-01",
+      "end": "2019-12"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Information Technology",
+      "institution": "Colorado State University",
+      "year": "2015"
+    }
+  ],
+  "total_years": 10.9,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pm_colons",
+  "needs_ocr": false,
+  "name": "Olivia Bennett",
+  "email": "olivia.bennett@example.com",
+  "phone": null,
+  "location": "Chicago, IL",
+  "skills": [
+    "Product Management",
+    "Agile",
+    "Scrum",
+    "SQL",
+    "Tableau",
+    "Excel",
+    "Figma",
+    "Data Analysis"
+  ],
+  "experience": [
+    {
+      "title": "Senior Product Manager",
+      "company": "Brightline Software",
+      "start": "2019-07",
+      "end": null
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "Harbor Media",
+      "start": "2015-09",
+      "end": "2019-05"
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA",
+      "institution": "Northwestern University",
+      "year": "2015"
+    }
+  ],
+  "total_years": 11.2,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills"
+  ]
+}

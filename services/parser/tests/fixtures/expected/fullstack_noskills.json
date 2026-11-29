@@ -1,0 +1,49 @@
+{
+  "id": "fullstack_noskills",
+  "needs_ocr": false,
+  "name": "Samir Haddad",
+  "email": "samir.haddad@example.com",
+  "phone": "(646) 555-0110",
+  "location": "New York, NY",
+  "skills": [
+    "React",
+    "Next.js",
+    "Node.js",
+    "GraphQL",
+    "MongoDB",
+    "Redis",
+    "Docker",
+    "AWS",
+    "JavaScript",
+    "TypeScript",
+    "REST APIs"
+  ],
+  "experience": [
+    {
+      "title": "Full Stack Engineer",
+      "company": "Parcelwise",
+      "start": "2019-02",
+      "end": null
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Fable & Finch",
+      "start": "2016-08",
+      "end": "2019-01"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Engineering",
+      "institution": "Rutgers University",
+      "year": "2016"
+    }
+  ],
+  "total_years": 10.3,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education"
+  ]
+}

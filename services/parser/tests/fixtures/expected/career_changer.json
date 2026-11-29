@@ -1,0 +1,53 @@
+{
+  "id": "career_changer",
+  "needs_ocr": false,
+  "name": "Maya Goldberg",
+  "email": "maya.goldberg@example.com",
+  "phone": "+1 (503) 555-0177",
+  "location": "Portland, OR",
+  "skills": [
+    "Excel",
+    "SQL",
+    "Python",
+    "Pandas",
+    "Tableau",
+    "Data Analysis",
+    "scikit-learn"
+  ],
+  "experience": [
+    {
+      "title": "Data Analyst",
+      "company": "Greenleaf Nonprofit Network",
+      "start": "2025-01",
+      "end": null
+    },
+    {
+      "title": "Mathematics Teacher",
+      "company": "Roosevelt High School",
+      "start": "2017-06",
+      "end": "2024-12"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Data Analytics Certificate",
+      "institution": "Cascade Data Academy",
+      "year": "2024"
+    },
+    {
+      "degree": "B.A. Mathematics",
+      "institution": "Portland State University",
+      "year": "2017"
+    }
+  ],
+  "total_years": 9.5,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "projects",
+    "other"
+  ]
+}

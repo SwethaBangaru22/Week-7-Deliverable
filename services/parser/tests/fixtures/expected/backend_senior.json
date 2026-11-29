@@ -1,0 +1,54 @@
+{
+  "id": "backend_senior",
+  "needs_ocr": false,
+  "name": "Daniel Okafor",
+  "email": "daniel.okafor@example.com",
+  "phone": "+1 (415) 555-0142",
+  "location": "San Francisco, CA",
+  "skills": [
+    "Python",
+    "Go",
+    "SQL",
+    "Django",
+    "FastAPI",
+    "PostgreSQL",
+    "Redis",
+    "Kafka",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Terraform",
+    "Git",
+    "CI/CD",
+    "REST APIs"
+  ],
+  "experience": [
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Northwind Payments",
+      "start": "2020-01",
+      "end": null
+    },
+    {
+      "title": "Backend Engineer",
+      "company": "Bluefin Logistics",
+      "start": "2017-06",
+      "end": "2019-12"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Science",
+      "institution": "University of Washington",
+      "year": "2017"
+    }
+  ],
+  "total_years": 9.5,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills"
+  ]
+}

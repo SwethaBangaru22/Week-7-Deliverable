@@ -1,0 +1,53 @@
+{
+  "id": "data_scientist_caps",
+  "needs_ocr": false,
+  "name": "Hannah Lindqvist",
+  "email": "hannah.lindqvist@example.com",
+  "phone": "+44 20 7946 0958",
+  "location": "London, UK",
+  "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "PyTorch",
+    "TensorFlow",
+    "scikit-learn",
+    "Pandas",
+    "Spark",
+    "Airflow",
+    "Tableau",
+    "AWS"
+  ],
+  "experience": [
+    {
+      "title": "Senior Data Scientist",
+      "company": "Quanta Retail",
+      "start": "2022-07",
+      "end": null
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Meridian Insurance",
+      "start": "2019-04",
+      "end": "2022-06"
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc. Statistics",
+      "institution": "University of Edinburgh",
+      "year": "2018"
+    }
+  ],
+  "total_years": 7.7,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications"
+  ]
+}

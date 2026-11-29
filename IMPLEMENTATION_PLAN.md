@@ -13,7 +13,13 @@ The project folder holds only the `Problem Statement` file, so everything here i
   - **Local dev uses PGlite + `@electric-sql/pglite-pgvector`**, an embedded Postgres, instead of the docker-compose Postgres, because Docker isn't installed. PGlite auto-migrates on first use; Neon is still the production database. The DB client picks Neon serverless, node-postgres, or PGlite from `DATABASE_URL`.
   - `pipeline_events` gained `org_id` and `candidate_id`, so events from parsing (before an application exists) appear on the timeline.
   - Local Inngest needs `INNGEST_DEV=1`, because v4 defaults to cloud mode.
-- **Verified:** tsc, eslint, 4 Vitest database tests (migrations, HNSW index, cosine ranking order, tenant dedupe, unique application), 5 parser pytest tests, and a live smoke test: `/api/health` reported the database and parser ok, a `swarm/ping` event made the heartbeat run Completed in the Inngest dev server, and `/jobs` redirected to sign-in.
+- **Phase 2 (parser) is done.** Three subagents built it in parallel: extraction + fixtures, skills + dates, NER + embeddings. I integrated the pipeline and endpoints.
+  - **Accuracy on 8 labeled synthetic resumes:** name, email, phone, location, experience dates, job titles, companies, years of experience (±0.5) and education are all 100%. Skills F1 is 0.88 with 100% recall; precision looks lower only because the 1,168-skill gazetteer finds real skills the labels don't list. The scanned PDF is flagged `needs_ocr`.
+  - **Tests:** 452 parser tests pass (fast suite plus model tests and the accuracy gate). A live run checked startup warm-up (~32 s), API-key auth, 384-d unit vectors from `/embed`, and the SSRF guard on `/parse`.
+  - **Runtime cost:** about 1.6 GB RAM with both models loaded, so the parser host needs at least 2 GB. GLiNER takes about 1.5–6 s per resume on CPU.
+  - **What changed from the plan:** resumes are downloaded only over https from allow-listed hosts, with a size cap and PDF check. The embedded profile text leaves out name and contact details. Python 3.14 locally, 3.12 in Docker.
+  - **Known limits:** three-column layouts, scanned PDFs (no OCR yet), and all-caps skill names ("REACT"). The labeled set is synthetic, so check accuracy on real resumes in Phase 4.
+- **Phase 1 verified:** tsc, eslint, 4 Vitest database tests (migrations, HNSW index, cosine ranking order, tenant dedupe, unique application), 5 parser pytest tests, and a live smoke test: `/api/health` reported the database and parser ok, a `swarm/ping` event made the heartbeat run Completed in the Inngest dev server, and `/jobs` redirected to sign-in.
 
 ## Key architecture decisions
 | Concern | Choice | Why |

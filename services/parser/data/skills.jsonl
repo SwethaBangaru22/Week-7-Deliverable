@@ -1,0 +1,1168 @@
+{"name": "Python", "aliases": ["Python3", "Python 3", "Python 2", "Python 2.7"], "category": "language", "case_sensitive": false}
+{"name": "Java", "aliases": ["Java 8", "Java 11", "Java 17", "Java 21", "Core Java", "Java SE"], "category": "language", "case_sensitive": false}
+{"name": "JavaScript", "aliases": ["JS", "ES6", "ES5", "ES2015", "ES2017", "ECMAScript", "Vanilla JS", "Vanilla JavaScript", "Javascript ES6"], "category": "language", "case_sensitive": false}
+{"name": "TypeScript", "aliases": ["typescript", "TYPESCRIPT", "TS"], "category": "language", "case_sensitive": true}
+{"name": "Go", "aliases": ["Golang", "golang", "GOLANG", "Go lang", "go lang", "GO LANG", "Go Lang", "Go language", "go language", "GO LANGUAGE", "Go Language", "Go programming", "go programming", "GO PROGRAMMING", "Go Programming"], "category": "language", "case_sensitive": true}
+{"name": "C++", "aliases": ["cpp", "C plus plus", "C++11", "C++14", "C++17", "C++20", "Modern C++"], "category": "language", "case_sensitive": false}
+{"name": "C#", "aliases": ["C sharp", "CSharp", "C#.NET"], "category": "language", "case_sensitive": false}
+{"name": "C", "aliases": ["ANSI C", "C99", "c99", "C11", "c11", "C programming", "c programming", "C PROGRAMMING", "C Programming", "C language", "c language", "C LANGUAGE", "C Language"], "category": "language", "case_sensitive": true}
+{"name": "SQL", "aliases": ["Structured Query Language", "SQL queries"], "category": "language", "case_sensitive": false}
+{"name": "R", "aliases": ["R programming", "r programming", "R PROGRAMMING", "R Programming", "R language", "r language", "R LANGUAGE", "R Language", "R Studio", "r studio", "R STUDIO", "RStudio", "rstudio", "RSTUDIO", "Rlang", "rlang", "RLANG"], "category": "language", "case_sensitive": true}
+{"name": "Ruby", "aliases": ["Ruby programming", "ruby programming", "RUBY PROGRAMMING", "Ruby Programming", "Ruby language", "ruby language", "RUBY LANGUAGE", "Ruby Language"], "category": "language", "case_sensitive": true}
+{"name": "Rust", "aliases": ["Rustlang", "rustlang", "RUSTLANG", "Rust lang", "rust lang", "RUST LANG", "Rust Lang", "Rust programming", "rust programming", "RUST PROGRAMMING", "Rust Programming"], "category": "language", "case_sensitive": true}
+{"name": "Swift", "aliases": ["Swift 5", "swift 5", "SWIFT 5", "Swift programming", "swift programming", "SWIFT PROGRAMMING", "Swift Programming", "Swift language", "swift language", "SWIFT LANGUAGE", "Swift Language"], "category": "language", "case_sensitive": true}
+{"name": "Kotlin", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Scala", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "PHP", "aliases": ["PHP 7", "PHP 8"], "category": "language", "case_sensitive": false}
+{"name": "Perl", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Lua", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Haskell", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Erlang", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Elixir", "aliases": ["Elixir lang", "elixir lang", "ELIXIR LANG", "Elixir Lang"], "category": "language", "case_sensitive": true}
+{"name": "Clojure", "aliases": ["ClojureScript"], "category": "language", "case_sensitive": false}
+{"name": "F#", "aliases": ["FSharp", "F sharp"], "category": "language", "case_sensitive": false}
+{"name": "OCaml", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Objective-C", "aliases": ["ObjC", "Obj-C", "Objective C"], "category": "language", "case_sensitive": false}
+{"name": "Dart", "aliases": ["Dart lang", "dart lang", "DART LANG", "Dart Lang", "Dart programming", "dart programming", "DART PROGRAMMING", "Dart Programming"], "category": "language", "case_sensitive": true}
+{"name": "Julia", "aliases": ["Julia lang", "julia lang", "JULIA LANG", "Julia Lang", "JuliaLang", "julialang", "JULIALANG", "Julia programming", "julia programming", "JULIA PROGRAMMING", "Julia Programming"], "category": "language", "case_sensitive": true}
+{"name": "MATLAB", "aliases": ["Matlab programming"], "category": "language", "case_sensitive": false}
+{"name": "SAS", "aliases": ["SAS programming", "sas programming", "SAS PROGRAMMING", "SAS Programming", "SAS Base", "sas base", "SAS BASE", "Base SAS", "base sas", "BASE SAS", "SAS Enterprise Guide", "sas enterprise guide", "SAS ENTERPRISE GUIDE"], "category": "language", "case_sensitive": true}
+{"name": "Groovy", "aliases": ["Apache Groovy", "apache groovy", "APACHE GROOVY"], "category": "language", "case_sensitive": true}
+{"name": "Visual Basic", "aliases": ["VB6", "Visual Basic 6"], "category": "language", "case_sensitive": false}
+{"name": "VBA", "aliases": ["Visual Basic for Applications", "Excel VBA"], "category": "language", "case_sensitive": false}
+{"name": "VB.NET", "aliases": ["Visual Basic .NET"], "category": "language", "case_sensitive": false}
+{"name": "Fortran", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "COBOL", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Assembly Language", "aliases": ["x86 Assembly", "ARM Assembly", "Assembly programming", "MIPS Assembly"], "category": "language", "case_sensitive": false}
+{"name": "Bash", "aliases": ["Bash scripting", "bash scripting", "BASH SCRIPTING", "Bash Scripting", "Bash script", "bash script", "BASH SCRIPT", "Bash Script", "Bash scripts", "bash scripts", "BASH SCRIPTS", "Bash Scripts", "BASH", "bash"], "category": "language", "case_sensitive": true}
+{"name": "Shell Scripting", "aliases": ["Shell scripts", "Shell script", "Unix shell scripting", "Linux shell scripting", "Unix Shell", "Shell programming"], "category": "language", "case_sensitive": false}
+{"name": "PowerShell", "aliases": ["Powershell scripting"], "category": "language", "case_sensitive": false}
+{"name": "Solidity", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Prolog", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Lisp", "aliases": ["Common Lisp"], "category": "language", "case_sensitive": false}
+{"name": "Zig", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Apex", "aliases": ["Salesforce Apex", "salesforce apex", "SALESFORCE APEX", "Apex programming", "apex programming", "APEX PROGRAMMING", "Apex Programming"], "category": "language", "case_sensitive": true}
+{"name": "ABAP", "aliases": ["SAP ABAP"], "category": "language", "case_sensitive": false}
+{"name": "PL/SQL", "aliases": ["PLSQL"], "category": "language", "case_sensitive": false}
+{"name": "T-SQL", "aliases": ["TSQL", "Transact-SQL"], "category": "language", "case_sensitive": false}
+{"name": "HTML", "aliases": ["HTML5", "HTML 5", "XHTML"], "category": "language", "case_sensitive": false}
+{"name": "CSS", "aliases": ["CSS3", "CSS 3", "Cascading Style Sheets"], "category": "language", "case_sensitive": false}
+{"name": "Sass", "aliases": ["SCSS"], "category": "language", "case_sensitive": false}
+{"name": "WebAssembly", "aliases": ["Wasm"], "category": "language", "case_sensitive": false}
+{"name": "CUDA", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "OpenCL", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Verilog", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "VHDL", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "SystemVerilog", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "VBScript", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "CoffeeScript", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "GraphQL", "aliases": ["Graph QL"], "category": "language", "case_sensitive": false}
+{"name": "Elm", "aliases": ["Elm lang", "elm lang", "ELM LANG", "Elm Lang", "Elm language", "elm language", "ELM LANGUAGE", "Elm Language"], "category": "language", "case_sensitive": true}
+{"name": "Smalltalk", "aliases": [], "category": "language", "case_sensitive": false}
+{"name": "Delphi", "aliases": ["Object Pascal"], "category": "language", "case_sensitive": false}
+{"name": "React", "aliases": ["React.js", "react.js", "REACT.JS", "ReactJS", "reactjs", "REACTJS", "React JS", "react js", "REACT JS", "REACT", "React 18", "react 18", "REACT 18", "React Hooks", "react hooks", "REACT HOOKS"], "category": "frontend", "case_sensitive": true}
+{"name": "React Native", "aliases": ["ReactNative", "React-Native"], "category": "frontend", "case_sensitive": false}
+{"name": "Next.js", "aliases": ["NextJS", "Next JS", "Next.js 13", "Next.js 14"], "category": "frontend", "case_sensitive": false}
+{"name": "Vue.js", "aliases": ["Vue", "VueJS", "Vue 3", "Vue.js 3", "Vue 2"], "category": "frontend", "case_sensitive": false}
+{"name": "Vuex", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Pinia", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Nuxt.js", "aliases": ["Nuxt", "NuxtJS", "Nuxt 3"], "category": "frontend", "case_sensitive": false}
+{"name": "Angular", "aliases": ["Angular 2", "angular 2", "ANGULAR 2", "ANGULAR", "Angular2", "angular2", "ANGULAR2", "Angular 2+", "angular 2+", "ANGULAR 2+", "Angular framework", "angular framework", "ANGULAR FRAMEWORK", "Angular Framework"], "category": "frontend", "case_sensitive": true}
+{"name": "AngularJS", "aliases": ["Angular.js", "Angular JS", "Angular 1"], "category": "frontend", "case_sensitive": false}
+{"name": "Svelte", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "SvelteKit", "aliases": ["Svelte Kit"], "category": "frontend", "case_sensitive": false}
+{"name": "Ember.js", "aliases": ["EmberJS", "Ember JS"], "category": "frontend", "case_sensitive": false}
+{"name": "Backbone.js", "aliases": ["BackboneJS"], "category": "frontend", "case_sensitive": false}
+{"name": "jQuery", "aliases": ["JQuery UI"], "category": "frontend", "case_sensitive": false}
+{"name": "Redux", "aliases": ["Redux Toolkit", "Redux-Saga", "Redux Saga"], "category": "frontend", "case_sensitive": false}
+{"name": "MobX", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Zustand", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "RxJS", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Tailwind CSS", "aliases": ["tailwind css", "TAILWIND CSS", "TailwindCSS", "tailwindcss", "TAILWINDCSS", "Tailwind", "TAILWIND"], "category": "frontend", "case_sensitive": true}
+{"name": "Bootstrap", "aliases": ["Twitter Bootstrap", "twitter bootstrap", "TWITTER BOOTSTRAP", "Bootstrap 4", "bootstrap 4", "BOOTSTRAP 4", "Bootstrap 5", "bootstrap 5", "BOOTSTRAP 5", "BOOTSTRAP"], "category": "frontend", "case_sensitive": true}
+{"name": "Material UI", "aliases": ["MUI", "Material-UI", "MaterialUI"], "category": "frontend", "case_sensitive": false}
+{"name": "Chakra UI", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Ant Design", "aliases": ["AntD"], "category": "frontend", "case_sensitive": false}
+{"name": "shadcn/ui", "aliases": ["shadcn", "shadcn ui"], "category": "frontend", "case_sensitive": false}
+{"name": "Styled Components", "aliases": ["styled-components"], "category": "frontend", "case_sensitive": false}
+{"name": "Webpack", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Vite", "aliases": ["Vite.js", "ViteJS"], "category": "frontend", "case_sensitive": false}
+{"name": "Babel", "aliases": ["Babel.js"], "category": "frontend", "case_sensitive": false}
+{"name": "Rollup", "aliases": ["Rollup.js", "rollup.js", "ROLLUP.JS", "RollupJS", "rollupjs", "ROLLUPJS"], "category": "frontend", "case_sensitive": true}
+{"name": "esbuild", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Gulp", "aliases": ["Gulp.js", "gulp.js", "GULP.JS", "GulpJS", "gulpjs", "GULPJS"], "category": "frontend", "case_sensitive": true}
+{"name": "Three.js", "aliases": ["ThreeJS"], "category": "frontend", "case_sensitive": false}
+{"name": "D3.js", "aliases": ["D3", "D3js"], "category": "frontend", "case_sensitive": false}
+{"name": "WebGL", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Storybook", "aliases": ["Storybook.js", "storybook.js", "STORYBOOK.JS", "STORYBOOK"], "category": "frontend", "case_sensitive": true}
+{"name": "Gatsby", "aliases": ["Gatsby.js", "gatsby.js", "GATSBY.JS", "GatsbyJS", "gatsbyjs", "GATSBYJS"], "category": "frontend", "case_sensitive": true}
+{"name": "Remix", "aliases": ["Remix.run", "remix.run", "REMIX.RUN", "Remix framework", "remix framework", "REMIX FRAMEWORK", "Remix Framework"], "category": "frontend", "case_sensitive": true}
+{"name": "Astro", "aliases": ["Astro.build", "astro.build", "ASTRO.BUILD", "Astro framework", "astro framework", "ASTRO FRAMEWORK", "Astro Framework"], "category": "frontend", "case_sensitive": true}
+{"name": "Preact", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "SolidJS", "aliases": ["Solid.js"], "category": "frontend", "case_sensitive": false}
+{"name": "Alpine.js", "aliases": ["AlpineJS"], "category": "frontend", "case_sensitive": false}
+{"name": "htmx", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Web Components", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Progressive Web Apps", "aliases": ["PWA", "PWAs", "Progressive Web App"], "category": "frontend", "case_sensitive": false}
+{"name": "Responsive Design", "aliases": ["Responsive Web Design"], "category": "frontend", "case_sensitive": false}
+{"name": "Web Accessibility", "aliases": ["WCAG", "a11y", "WCAG 2.1", "ADA compliance", "Section 508"], "category": "frontend", "case_sensitive": false}
+{"name": "Single Page Applications", "aliases": ["Single-Page Applications", "Single Page Application"], "category": "frontend", "case_sensitive": false}
+{"name": "Electron", "aliases": ["Electron.js", "electron.js", "ELECTRON.JS", "ElectronJS", "electronjs", "ELECTRONJS"], "category": "frontend", "case_sensitive": true}
+{"name": "Frontend Development", "aliases": ["Front-End Development", "Front End Development", "Frontend Engineering", "Front-end Engineering"], "category": "frontend", "case_sensitive": false}
+{"name": "Web Development", "aliases": ["Web Dev", "Web Application Development"], "category": "frontend", "case_sensitive": false}
+{"name": "Full-Stack Development", "aliases": ["Full Stack Development", "Fullstack Development", "Full-Stack Engineering", "Full Stack Engineering"], "category": "frontend", "case_sensitive": false}
+{"name": "Browser DevTools", "aliases": ["Chrome DevTools"], "category": "frontend", "case_sensitive": false}
+{"name": "Web Performance", "aliases": ["Core Web Vitals", "Web Performance Optimization"], "category": "frontend", "case_sensitive": false}
+{"name": "Micro Frontends", "aliases": ["Micro-frontends", "Microfrontends"], "category": "frontend", "case_sensitive": false}
+{"name": "Server-Side Rendering", "aliases": ["SSR", "Server Side Rendering"], "category": "frontend", "case_sensitive": false}
+{"name": "JSON", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "XML", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "AJAX", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "DOM Manipulation", "aliases": ["DOM manipulation techniques"], "category": "frontend", "case_sensitive": false}
+{"name": "Handlebars", "aliases": ["Handlebars.js", "handlebars.js", "HANDLEBARS.JS", "HandlebarsJS", "handlebarsjs", "HANDLEBARSJS"], "category": "frontend", "case_sensitive": true}
+{"name": "Jinja", "aliases": ["Jinja2"], "category": "frontend", "case_sensitive": false}
+{"name": "Pug", "aliases": ["Pug.js", "pug.js", "PUG.JS"], "category": "frontend", "case_sensitive": true}
+{"name": "Leaflet", "aliases": ["Leaflet.js", "leaflet.js", "LEAFLET.JS", "LeafletJS", "leafletjs", "LEAFLETJS"], "category": "frontend", "case_sensitive": true}
+{"name": "Mapbox", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "Chart.js", "aliases": ["ChartJS"], "category": "frontend", "case_sensitive": false}
+{"name": "Highcharts", "aliases": [], "category": "frontend", "case_sensitive": false}
+{"name": "ECharts", "aliases": ["Apache ECharts"], "category": "frontend", "case_sensitive": false}
+{"name": "Android", "aliases": ["Android Development", "Android SDK", "Android App Development"], "category": "mobile", "case_sensitive": false}
+{"name": "iOS", "aliases": ["iOS Development", "iOS App Development", "iOS SDK"], "category": "mobile", "case_sensitive": false}
+{"name": "Flutter", "aliases": ["Flutter SDK", "flutter sdk", "FLUTTER SDK", "FLUTTER"], "category": "mobile", "case_sensitive": true}
+{"name": "SwiftUI", "aliases": ["Swift UI"], "category": "mobile", "case_sensitive": false}
+{"name": "UIKit", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Jetpack Compose", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Xamarin", "aliases": ["Xamarin.Forms"], "category": "mobile", "case_sensitive": false}
+{"name": "Ionic", "aliases": ["Ionic Framework", "ionic framework", "IONIC FRAMEWORK"], "category": "mobile", "case_sensitive": true}
+{"name": "Cordova", "aliases": ["Apache Cordova", "PhoneGap"], "category": "mobile", "case_sensitive": false}
+{"name": "Expo", "aliases": ["Expo Go", "expo go", "EXPO GO", "Expo SDK", "expo sdk", "EXPO SDK"], "category": "mobile", "case_sensitive": true}
+{"name": "Kotlin Multiplatform", "aliases": ["KMP", "Kotlin Multiplatform Mobile"], "category": "mobile", "case_sensitive": false}
+{"name": "Mobile Development", "aliases": ["Mobile App Development", "Mobile Application Development", "Mobile Apps Development"], "category": "mobile", "case_sensitive": false}
+{"name": "Core Data", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Firebase Cloud Messaging", "aliases": ["FCM"], "category": "mobile", "case_sensitive": false}
+{"name": "App Store Optimization", "aliases": ["ASO"], "category": "mobile", "case_sensitive": false}
+{"name": "Room Database", "aliases": ["Android Room"], "category": "mobile", "case_sensitive": false}
+{"name": "Retrofit", "aliases": ["Retrofit2", "retrofit2", "RETROFIT2"], "category": "mobile", "case_sensitive": true}
+{"name": "Cocoa Touch", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Combine framework", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "RxSwift", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "RxJava", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Android Jetpack", "aliases": [], "category": "mobile", "case_sensitive": false}
+{"name": "Node.js", "aliases": ["node.js", "NODE.JS", "NodeJS", "nodejs", "NODEJS", "Node JS", "node js", "NODE JS", "Node", "Node.js 18", "node.js 18", "NODE.JS 18"], "category": "backend", "case_sensitive": true}
+{"name": "Express.js", "aliases": ["express.js", "EXPRESS.JS", "ExpressJS", "expressjs", "EXPRESSJS", "Express JS", "express js", "EXPRESS JS", "Express"], "category": "backend", "case_sensitive": true}
+{"name": "NestJS", "aliases": ["Nest.js", "Nest JS"], "category": "backend", "case_sensitive": false}
+{"name": "Fastify", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Koa", "aliases": ["Koa.js"], "category": "backend", "case_sensitive": false}
+{"name": "Hapi.js", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Django", "aliases": ["Django framework"], "category": "backend", "case_sensitive": false}
+{"name": "Django REST Framework", "aliases": ["DRF", "Django Rest"], "category": "backend", "case_sensitive": false}
+{"name": "FastAPI", "aliases": ["Fast API"], "category": "backend", "case_sensitive": false}
+{"name": "Flask", "aliases": ["Flask framework", "flask framework", "FLASK FRAMEWORK", "Flask Framework", "FLASK", "Flask API", "flask api", "FLASK API"], "category": "backend", "case_sensitive": true}
+{"name": "Spring Boot", "aliases": ["SpringBoot", "Spring-Boot", "Spring Boot 3"], "category": "backend", "case_sensitive": false}
+{"name": "Spring Framework", "aliases": ["Spring MVC", "Spring Core"], "category": "backend", "case_sensitive": false}
+{"name": "Spring Cloud", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Spring Security", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Spring Data", "aliases": ["Spring Data JPA"], "category": "backend", "case_sensitive": false}
+{"name": "Hibernate", "aliases": ["Hibernate ORM"], "category": "backend", "case_sensitive": false}
+{"name": "JPA", "aliases": ["Java Persistence API"], "category": "backend", "case_sensitive": false}
+{"name": "Java EE", "aliases": ["J2EE", "Jakarta EE", "JEE"], "category": "backend", "case_sensitive": false}
+{"name": "Maven", "aliases": ["Apache Maven", "apache maven", "APACHE MAVEN", "MAVEN"], "category": "backend", "case_sensitive": true}
+{"name": "Gradle", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Ruby on Rails", "aliases": ["ruby on rails", "RUBY ON RAILS", "Ruby On Rails", "RoR", "Rails", "Rails 7", "rails 7", "RAILS 7", "Ruby-on-Rails", "ruby-on-rails", "RUBY-ON-RAILS"], "category": "backend", "case_sensitive": true}
+{"name": "Sinatra framework", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Laravel", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Symfony", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "CodeIgniter", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "CakePHP", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Phoenix Framework", "aliases": ["Elixir Phoenix"], "category": "backend", "case_sensitive": false}
+{"name": "ASP.NET", "aliases": ["ASP.NET Core", "ASP.NET MVC", "ASP.NET Web API", "ASP .NET"], "category": "backend", "case_sensitive": false}
+{"name": ".NET", "aliases": [".NET Core", ".NET Framework", "dotnet", ".NET 6", ".NET 7", ".NET 8"], "category": "backend", "case_sensitive": false}
+{"name": "Entity Framework", "aliases": ["EF Core", "Entity Framework Core"], "category": "backend", "case_sensitive": false}
+{"name": "Blazor", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "LINQ", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "WCF", "aliases": ["Windows Communication Foundation"], "category": "backend", "case_sensitive": false}
+{"name": "WPF", "aliases": ["Windows Presentation Foundation"], "category": "backend", "case_sensitive": false}
+{"name": "WinForms", "aliases": ["Windows Forms"], "category": "backend", "case_sensitive": false}
+{"name": "Gin", "aliases": ["Gin Gonic", "gin gonic", "GIN GONIC", "Gin-Gonic", "gin-gonic", "GIN-GONIC", "Gin framework", "gin framework", "GIN FRAMEWORK", "Gin Framework"], "category": "backend", "case_sensitive": true}
+{"name": "Actix", "aliases": ["Actix Web", "Actix-web"], "category": "backend", "case_sensitive": false}
+{"name": "Tokio", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Ktor", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Micronaut", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Quarkus", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Vert.x", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Play Framework", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Akka", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "gRPC", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Protocol Buffers", "aliases": ["Protobuf", "protobufs"], "category": "backend", "case_sensitive": false}
+{"name": "REST APIs", "aliases": ["rest apis", "REST APIS", "REST API", "rest api", "RESTful APIs", "restful apis", "RESTFUL APIS", "RESTful API", "restful api", "RESTFUL API", "RESTful", "restful", "RESTFUL", "REST", "RESTful services", "restful services", "RESTFUL SERVICES", "RESTful Services", "RESTful web services", "restful web services", "RESTFUL WEB SERVICES", "RESTful Web Services", "REST services", "rest services", "REST SERVICES", "REST Services", "RESTful Web APIs", "restful web apis", "RESTFUL WEB APIS", "REST endpoints", "rest endpoints", "REST ENDPOINTS", "REST Endpoints"], "category": "backend", "case_sensitive": true}
+{"name": "SOAP", "aliases": ["SOAP APIs", "soap apis", "SOAP APIS", "SOAP web services", "soap web services", "SOAP WEB SERVICES", "SOAP Web Services", "SOAP services", "soap services", "SOAP SERVICES", "SOAP Services"], "category": "backend", "case_sensitive": true}
+{"name": "WebSockets", "aliases": ["WebSocket", "Web Sockets"], "category": "backend", "case_sensitive": false}
+{"name": "Socket.IO", "aliases": ["SocketIO"], "category": "backend", "case_sensitive": false}
+{"name": "Microservices", "aliases": ["Microservice architecture", "Micro-services", "Microservices architecture", "Microservice"], "category": "backend", "case_sensitive": false}
+{"name": "Event-Driven Architecture", "aliases": ["Event Driven Architecture", "Event-driven systems"], "category": "backend", "case_sensitive": false}
+{"name": "Serverless", "aliases": ["Serverless Architecture", "Serverless Computing"], "category": "backend", "case_sensitive": false}
+{"name": "API Design", "aliases": ["API Development"], "category": "backend", "case_sensitive": false}
+{"name": "OpenAPI", "aliases": ["openapi", "OPENAPI", "Swagger", "SWAGGER", "OpenAPI Specification", "openapi specification", "OPENAPI SPECIFICATION", "Swagger UI", "swagger ui", "SWAGGER UI", "OpenAPI 3", "openapi 3", "OPENAPI 3"], "category": "backend", "case_sensitive": true}
+{"name": "Apollo GraphQL", "aliases": ["Apollo Server", "Apollo Client"], "category": "backend", "case_sensitive": false}
+{"name": "Prisma", "aliases": ["Prisma ORM"], "category": "backend", "case_sensitive": false}
+{"name": "Sequelize", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "TypeORM", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "SQLAlchemy", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Mongoose", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Drizzle ORM", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Celery", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "RabbitMQ", "aliases": ["Rabbit MQ"], "category": "backend", "case_sensitive": false}
+{"name": "Kafka", "aliases": ["Apache Kafka", "Kafka Streams", "Confluent Kafka"], "category": "backend", "case_sensitive": false}
+{"name": "ActiveMQ", "aliases": ["Apache ActiveMQ"], "category": "backend", "case_sensitive": false}
+{"name": "NATS", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "ZeroMQ", "aliases": ["ZMQ"], "category": "backend", "case_sensitive": false}
+{"name": "Message Queues", "aliases": ["Message Queue", "Message Brokers", "Message Queuing"], "category": "backend", "case_sensitive": false}
+{"name": "Nginx", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Apache HTTP Server", "aliases": ["Apache httpd", "Apache Web Server"], "category": "backend", "case_sensitive": false}
+{"name": "Tomcat", "aliases": ["Apache Tomcat"], "category": "backend", "case_sensitive": false}
+{"name": "Gunicorn", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Uvicorn", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Pydantic", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "OAuth", "aliases": ["OAuth 2.0", "OAuth2", "OAuth 2"], "category": "backend", "case_sensitive": false}
+{"name": "JWT", "aliases": ["JSON Web Tokens", "JSON Web Token"], "category": "backend", "case_sensitive": false}
+{"name": "OpenID Connect", "aliases": ["OIDC"], "category": "backend", "case_sensitive": false}
+{"name": "SAML", "aliases": ["SAML 2.0"], "category": "backend", "case_sensitive": false}
+{"name": "Keycloak", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Auth0", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Firebase", "aliases": ["Google Firebase", "Firebase Auth", "Firebase Authentication"], "category": "backend", "case_sensitive": false}
+{"name": "Supabase", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Strapi", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Contentful", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Sanity CMS", "aliases": ["Sanity.io"], "category": "backend", "case_sensitive": false}
+{"name": "WordPress", "aliases": ["Wordpress development"], "category": "backend", "case_sensitive": false}
+{"name": "Shopify", "aliases": ["Shopify Liquid"], "category": "backend", "case_sensitive": false}
+{"name": "Magento", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Drupal", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Joomla", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Stripe", "aliases": ["Stripe API", "stripe api", "STRIPE API", "Stripe Payments", "stripe payments", "STRIPE PAYMENTS"], "category": "backend", "case_sensitive": true}
+{"name": "Twilio", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "SendGrid", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Elastic Beanstalk", "aliases": ["AWS Elastic Beanstalk"], "category": "backend", "case_sensitive": false}
+{"name": "Backend Development", "aliases": ["Back-End Development", "Back End Development", "Backend Engineering", "Back-end Engineering"], "category": "backend", "case_sensitive": false}
+{"name": "Web Services", "aliases": ["Web Service"], "category": "backend", "case_sensitive": false}
+{"name": "Caching", "aliases": ["Cache Optimization"], "category": "backend", "case_sensitive": false}
+{"name": "Inngest", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Temporal", "aliases": ["Temporal.io", "temporal.io", "TEMPORAL.IO", "Temporal workflows", "temporal workflows", "TEMPORAL WORKFLOWS", "Temporal Workflows"], "category": "backend", "case_sensitive": true}
+{"name": "tRPC", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Deno", "aliases": [], "category": "backend", "case_sensitive": false}
+{"name": "Bun", "aliases": ["Bun.js", "bun.js", "BUN.JS", "Bun runtime", "bun runtime", "BUN RUNTIME", "Bun Runtime"], "category": "backend", "case_sensitive": true}
+{"name": "Kong", "aliases": ["Kong Gateway"], "category": "backend", "case_sensitive": false}
+{"name": "Webhooks", "aliases": ["Webhook"], "category": "backend", "case_sensitive": false}
+{"name": "PostgreSQL", "aliases": ["Postgres", "psql", "PostgresSQL", "Postgre SQL", "Postgres SQL"], "category": "database", "case_sensitive": false}
+{"name": "PostGIS", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "MySQL", "aliases": ["My SQL"], "category": "database", "case_sensitive": false}
+{"name": "MariaDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "SQLite", "aliases": ["SQLite3"], "category": "database", "case_sensitive": false}
+{"name": "Microsoft SQL Server", "aliases": ["SQL Server", "MSSQL", "MS SQL", "MS SQL Server", "MS-SQL"], "category": "database", "case_sensitive": false}
+{"name": "Oracle Database", "aliases": ["Oracle DB", "Oracle RDBMS", "Oracle 11g", "Oracle 12c", "Oracle 19c", "Oracle SQL"], "category": "database", "case_sensitive": false}
+{"name": "MongoDB", "aliases": ["Mongo", "Mongo DB", "MongoDB Atlas"], "category": "database", "case_sensitive": false}
+{"name": "Redis", "aliases": ["Redis Cache", "ElastiCache"], "category": "database", "case_sensitive": false}
+{"name": "Cassandra", "aliases": ["Apache Cassandra", "apache cassandra", "APACHE CASSANDRA", "CASSANDRA"], "category": "database", "case_sensitive": true}
+{"name": "DynamoDB", "aliases": ["Amazon DynamoDB", "AWS DynamoDB", "Dynamo DB"], "category": "database", "case_sensitive": false}
+{"name": "Couchbase", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "CouchDB", "aliases": ["Apache CouchDB"], "category": "database", "case_sensitive": false}
+{"name": "Neo4j", "aliases": ["Cypher query language"], "category": "database", "case_sensitive": false}
+{"name": "Elasticsearch", "aliases": ["Elastic Search"], "category": "database", "case_sensitive": false}
+{"name": "OpenSearch", "aliases": ["Amazon OpenSearch"], "category": "database", "case_sensitive": false}
+{"name": "Solr", "aliases": ["Apache Solr"], "category": "database", "case_sensitive": false}
+{"name": "Firestore", "aliases": ["Cloud Firestore", "Google Firestore"], "category": "database", "case_sensitive": false}
+{"name": "Snowflake", "aliases": ["Snowflake Data Cloud", "snowflake data cloud", "SNOWFLAKE DATA CLOUD", "SNOWFLAKE", "SnowSQL", "snowsql", "SNOWSQL"], "category": "database", "case_sensitive": true}
+{"name": "BigQuery", "aliases": ["Google BigQuery", "Big Query", "GCP BigQuery"], "category": "database", "case_sensitive": false}
+{"name": "Redshift", "aliases": ["Amazon Redshift", "AWS Redshift"], "category": "database", "case_sensitive": false}
+{"name": "ClickHouse", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "CockroachDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "TimescaleDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "InfluxDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Memcached", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "HBase", "aliases": ["Apache HBase"], "category": "database", "case_sensitive": false}
+{"name": "Teradata", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "IBM Db2", "aliases": ["DB2"], "category": "database", "case_sensitive": false}
+{"name": "Pinecone", "aliases": ["Pinecone DB", "pinecone db", "PINECONE DB", "Pinecone vector database", "pinecone vector database", "PINECONE VECTOR DATABASE", "Pinecone Vector Database"], "category": "database", "case_sensitive": true}
+{"name": "Weaviate", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Milvus", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Qdrant", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "pgvector", "aliases": ["pg_vector"], "category": "database", "case_sensitive": false}
+{"name": "ChromaDB", "aliases": ["Chroma DB"], "category": "database", "case_sensitive": false}
+{"name": "FAISS", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Vector Databases", "aliases": ["Vector Database", "Vector DB", "Vector DBs", "Vector Stores", "Vector Store"], "category": "database", "case_sensitive": false}
+{"name": "NoSQL", "aliases": ["No-SQL"], "category": "database", "case_sensitive": false}
+{"name": "Database Design", "aliases": ["Database Schema Design", "Schema Design"], "category": "database", "case_sensitive": false}
+{"name": "Database Administration", "aliases": ["DBA", "Database Management"], "category": "database", "case_sensitive": false}
+{"name": "Stored Procedures", "aliases": ["Stored Procedure"], "category": "database", "case_sensitive": false}
+{"name": "Query Optimization", "aliases": ["SQL Optimization", "Query Tuning", "SQL Tuning", "SQL Performance Tuning"], "category": "database", "case_sensitive": false}
+{"name": "Microsoft Access", "aliases": ["MS Access"], "category": "database", "case_sensitive": false}
+{"name": "Azure Cosmos DB", "aliases": ["Cosmos DB", "CosmosDB"], "category": "database", "case_sensitive": false}
+{"name": "Amazon Aurora", "aliases": ["AWS Aurora", "Aurora PostgreSQL", "Aurora MySQL"], "category": "database", "case_sensitive": false}
+{"name": "Amazon RDS", "aliases": ["AWS RDS", "RDS"], "category": "database", "case_sensitive": false}
+{"name": "Hive", "aliases": ["Apache Hive", "apache hive", "APACHE HIVE", "HiveQL", "hiveql", "HIVEQL", "HIVE"], "category": "database", "case_sensitive": true}
+{"name": "Presto", "aliases": ["PrestoDB"], "category": "database", "case_sensitive": false}
+{"name": "Trino", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Druid", "aliases": ["Apache Druid", "apache druid", "APACHE DRUID"], "category": "database", "case_sensitive": true}
+{"name": "Delta Lake", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Iceberg", "aliases": ["Apache Iceberg", "apache iceberg", "APACHE ICEBERG"], "category": "database", "case_sensitive": true}
+{"name": "Apache Hudi", "aliases": ["Hudi"], "category": "database", "case_sensitive": false}
+{"name": "ArangoDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Realm Database", "aliases": ["MongoDB Realm"], "category": "database", "case_sensitive": false}
+{"name": "SSIS", "aliases": ["SQL Server Integration Services"], "category": "database", "case_sensitive": false}
+{"name": "SSRS", "aliases": ["SQL Server Reporting Services"], "category": "database", "case_sensitive": false}
+{"name": "SSAS", "aliases": ["SQL Server Analysis Services"], "category": "database", "case_sensitive": false}
+{"name": "Sybase", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Amazon Neptune", "aliases": ["AWS Neptune"], "category": "database", "case_sensitive": false}
+{"name": "SurrealDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "DuckDB", "aliases": [], "category": "database", "case_sensitive": false}
+{"name": "Database Migrations", "aliases": ["Schema Migrations"], "category": "database", "case_sensitive": false}
+{"name": "ORM", "aliases": ["Object-Relational Mapping", "Object Relational Mapping"], "category": "database", "case_sensitive": false}
+{"name": "Data Replication", "aliases": ["Database Replication"], "category": "database", "case_sensitive": false}
+{"name": "Sharding", "aliases": ["Database Sharding"], "category": "database", "case_sensitive": false}
+{"name": "AWS", "aliases": ["Amazon Web Services", "Amazon AWS", "AWS Cloud"], "category": "cloud", "case_sensitive": false}
+{"name": "GCP", "aliases": ["Google Cloud", "Google Cloud Platform", "GCloud", "Google Cloud Services"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure", "aliases": ["Microsoft Azure", "MS Azure", "Azure Cloud"], "category": "cloud", "case_sensitive": false}
+{"name": "EC2", "aliases": ["Amazon EC2", "AWS EC2"], "category": "cloud", "case_sensitive": false}
+{"name": "S3", "aliases": ["Amazon S3", "AWS S3"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Lambda", "aliases": ["aws lambda", "AWS LAMBDA", "Amazon Lambda", "amazon lambda", "AMAZON LAMBDA", "Lambda", "Lambda functions", "lambda functions", "LAMBDA FUNCTIONS", "Lambda Functions"], "category": "cloud", "case_sensitive": true}
+{"name": "Amazon ECS", "aliases": ["AWS ECS", "ECS", "Elastic Container Service"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon EKS", "aliases": ["AWS EKS", "EKS", "Elastic Kubernetes Service"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Fargate", "aliases": ["Fargate"], "category": "cloud", "case_sensitive": false}
+{"name": "CloudFormation", "aliases": ["AWS CloudFormation", "CFN"], "category": "cloud", "case_sensitive": false}
+{"name": "CloudWatch", "aliases": ["Amazon CloudWatch", "AWS CloudWatch"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS IAM", "aliases": ["Amazon IAM"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon SQS", "aliases": ["AWS SQS", "SQS", "Simple Queue Service"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon SNS", "aliases": ["AWS SNS", "SNS", "Simple Notification Service"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon Kinesis", "aliases": ["AWS Kinesis", "Kinesis", "Kinesis Data Streams"], "category": "cloud", "case_sensitive": false}
+{"name": "Route 53", "aliases": ["Route53", "Amazon Route 53", "AWS Route 53"], "category": "cloud", "case_sensitive": false}
+{"name": "API Gateway", "aliases": ["AWS API Gateway", "Amazon API Gateway"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Step Functions", "aliases": ["Step Functions"], "category": "cloud", "case_sensitive": false}
+{"name": "SageMaker", "aliases": ["Amazon SageMaker", "AWS SageMaker"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Glue", "aliases": ["aws glue", "AWS GLUE", "Amazon Glue", "amazon glue", "AMAZON GLUE", "Glue ETL", "glue etl", "GLUE ETL", "Glue jobs", "glue jobs", "GLUE JOBS", "Glue Jobs"], "category": "cloud", "case_sensitive": true}
+{"name": "AWS CDK", "aliases": ["CDK", "Cloud Development Kit"], "category": "cloud", "case_sensitive": false}
+{"name": "CloudFront", "aliases": ["Amazon CloudFront", "AWS CloudFront"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon EMR", "aliases": ["AWS EMR", "Elastic MapReduce"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon Athena", "aliases": ["AWS Athena"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Amplify", "aliases": ["Amazon Amplify"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon Bedrock", "aliases": ["AWS Bedrock"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon Cognito", "aliases": ["AWS Cognito", "Cognito"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon VPC", "aliases": ["AWS VPC", "VPC", "Virtual Private Cloud"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon EventBridge", "aliases": ["AWS EventBridge", "EventBridge"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS SAM", "aliases": ["Serverless Application Model"], "category": "cloud", "case_sensitive": false}
+{"name": "Amazon ECR", "aliases": ["AWS ECR", "ECR"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Secrets Manager", "aliases": ["Secrets Manager"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Certified Solutions Architect", "aliases": ["AWS Solutions Architect Associate", "AWS Certified Solutions Architect Associate", "AWS SAA"], "category": "cloud", "case_sensitive": false}
+{"name": "AWS Certified Developer", "aliases": ["AWS Developer Associate"], "category": "cloud", "case_sensitive": false}
+{"name": "Google Kubernetes Engine", "aliases": ["GKE"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Run", "aliases": ["Google Cloud Run", "GCP Cloud Run"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Functions", "aliases": ["Google Cloud Functions", "GCP Cloud Functions"], "category": "cloud", "case_sensitive": false}
+{"name": "Google App Engine", "aliases": ["App Engine", "GAE"], "category": "cloud", "case_sensitive": false}
+{"name": "Compute Engine", "aliases": ["Google Compute Engine", "GCE"], "category": "cloud", "case_sensitive": false}
+{"name": "Google Cloud Storage", "aliases": ["GCS", "Cloud Storage"], "category": "cloud", "case_sensitive": false}
+{"name": "Pub/Sub", "aliases": ["Google Pub/Sub", "Cloud Pub/Sub", "PubSub", "GCP Pub/Sub"], "category": "cloud", "case_sensitive": false}
+{"name": "Dataflow", "aliases": ["Google Dataflow", "Cloud Dataflow"], "category": "cloud", "case_sensitive": false}
+{"name": "Dataproc", "aliases": ["Google Dataproc", "Cloud Dataproc"], "category": "cloud", "case_sensitive": false}
+{"name": "Vertex AI", "aliases": ["Google Vertex AI", "VertexAI"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud SQL", "aliases": ["Google Cloud SQL"], "category": "cloud", "case_sensitive": false}
+{"name": "Bigtable", "aliases": ["Cloud Bigtable", "Google Bigtable"], "category": "cloud", "case_sensitive": false}
+{"name": "Google Cloud Composer", "aliases": ["Cloud Composer"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Functions", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Azure DevOps", "aliases": ["VSTS", "Azure Pipelines", "Azure Repos", "Azure Boards", "TFS", "Team Foundation Server"], "category": "cloud", "case_sensitive": false}
+{"name": "AKS", "aliases": ["Azure Kubernetes Service"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Data Factory", "aliases": ["ADF"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Synapse", "aliases": ["Synapse Analytics", "Azure Synapse Analytics"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Blob Storage", "aliases": ["Azure Storage", "Blob Storage"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure SQL", "aliases": ["Azure SQL Database"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Active Directory", "aliases": ["Azure AD", "Entra ID", "Microsoft Entra ID", "AAD", "Microsoft Entra"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure App Service", "aliases": ["Azure Web Apps"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Machine Learning", "aliases": ["Azure ML"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure OpenAI", "aliases": ["Azure OpenAI Service"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Databricks", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Logic Apps", "aliases": ["Logic Apps"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Service Bus", "aliases": ["Service Bus"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Event Hubs", "aliases": ["Event Hubs"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Key Vault", "aliases": ["Key Vault"], "category": "cloud", "case_sensitive": false}
+{"name": "ARM Templates", "aliases": ["Azure Resource Manager"], "category": "cloud", "case_sensitive": false}
+{"name": "Azure Bicep", "aliases": ["Bicep templates"], "category": "cloud", "case_sensitive": false}
+{"name": "AZ-900", "aliases": ["Azure Fundamentals"], "category": "cloud", "case_sensitive": false}
+{"name": "AZ-104", "aliases": ["Azure Administrator"], "category": "cloud", "case_sensitive": false}
+{"name": "Heroku", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "DigitalOcean", "aliases": ["Digital Ocean"], "category": "cloud", "case_sensitive": false}
+{"name": "Vercel", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Netlify", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Cloudflare", "aliases": ["Cloudflare Workers", "Cloudflare Pages"], "category": "cloud", "case_sensitive": false}
+{"name": "Linode", "aliases": ["Akamai Cloud"], "category": "cloud", "case_sensitive": false}
+{"name": "OpenStack", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "IBM Cloud", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Oracle Cloud", "aliases": ["Oracle Cloud Infrastructure", "OCI"], "category": "cloud", "case_sensitive": false}
+{"name": "Alibaba Cloud", "aliases": ["Aliyun"], "category": "cloud", "case_sensitive": false}
+{"name": "Railway.app", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Fly.io", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "Render.com", "aliases": [], "category": "cloud", "case_sensitive": false}
+{"name": "VMware", "aliases": ["VMware vSphere", "vSphere", "ESXi", "vCenter"], "category": "cloud", "case_sensitive": false}
+{"name": "Hyper-V", "aliases": ["HyperV"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Computing", "aliases": ["Cloud Technologies", "Cloud Platforms", "Cloud Services"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Architecture", "aliases": ["Cloud Solutions Architecture", "Cloud Design"], "category": "cloud", "case_sensitive": false}
+{"name": "Multi-Cloud", "aliases": ["Multicloud", "Hybrid Cloud"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Migration", "aliases": ["Cloud Migrations"], "category": "cloud", "case_sensitive": false}
+{"name": "Cloud Cost Optimization", "aliases": ["FinOps"], "category": "cloud", "case_sensitive": false}
+{"name": "Docker", "aliases": ["Docker containers", "Dockerfile", "Dockerfiles", "Docker Engine"], "category": "devops", "case_sensitive": false}
+{"name": "Docker Compose", "aliases": ["docker-compose", "Compose files"], "category": "devops", "case_sensitive": false}
+{"name": "Docker Swarm", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Kubernetes", "aliases": ["k8s", "kube", "Kubernetes cluster", "Kubernetes clusters"], "category": "devops", "case_sensitive": false}
+{"name": "Helm", "aliases": ["Helm charts", "helm charts", "HELM CHARTS", "Helm Charts", "Helm chart", "helm chart", "HELM CHART", "Helm Chart", "HELM", "Helm 3", "helm 3", "HELM 3"], "category": "devops", "case_sensitive": true}
+{"name": "OpenShift", "aliases": ["Red Hat OpenShift", "OpenShift Container Platform"], "category": "devops", "case_sensitive": false}
+{"name": "Terraform", "aliases": ["HashiCorp Terraform", "Terraform Cloud", "Terraform Enterprise", "TF modules"], "category": "devops", "case_sensitive": false}
+{"name": "Ansible", "aliases": ["Ansible Tower", "Ansible playbooks", "AWX"], "category": "devops", "case_sensitive": false}
+{"name": "Puppet", "aliases": ["Puppet Enterprise", "puppet enterprise", "PUPPET ENTERPRISE", "Puppet Labs", "puppet labs", "PUPPET LABS"], "category": "devops", "case_sensitive": true}
+{"name": "Chef", "aliases": ["Chef Infra", "chef infra", "CHEF INFRA", "Chef Automate", "chef automate", "CHEF AUTOMATE", "Opscode Chef", "opscode chef", "OPSCODE CHEF"], "category": "devops", "case_sensitive": true}
+{"name": "SaltStack", "aliases": ["Salt Stack"], "category": "devops", "case_sensitive": false}
+{"name": "Pulumi", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "HashiCorp Packer", "aliases": ["Packer.io"], "category": "devops", "case_sensitive": false}
+{"name": "Vagrant", "aliases": ["HashiCorp Vagrant", "hashicorp vagrant", "HASHICORP VAGRANT"], "category": "devops", "case_sensitive": true}
+{"name": "HashiCorp Consul", "aliases": ["Consul service mesh"], "category": "devops", "case_sensitive": false}
+{"name": "HashiCorp Vault", "aliases": ["Vault secrets"], "category": "devops", "case_sensitive": false}
+{"name": "Jenkins", "aliases": ["Jenkins CI", "jenkins ci", "JENKINS CI", "Jenkins pipelines", "jenkins pipelines", "JENKINS PIPELINES", "Jenkins Pipelines", "Jenkins pipeline", "jenkins pipeline", "JENKINS PIPELINE", "Jenkins Pipeline", "Jenkinsfile", "jenkinsfile", "JENKINSFILE", "JENKINS"], "category": "devops", "case_sensitive": true}
+{"name": "GitHub Actions", "aliases": ["GH Actions", "GitHub Workflows"], "category": "devops", "case_sensitive": false}
+{"name": "GitLab CI", "aliases": ["GitLab CI/CD", "GitLab Pipelines", "GitLab Runner", "GitLab-CI"], "category": "devops", "case_sensitive": false}
+{"name": "CircleCI", "aliases": ["Circle CI"], "category": "devops", "case_sensitive": false}
+{"name": "Travis CI", "aliases": ["TravisCI"], "category": "devops", "case_sensitive": false}
+{"name": "TeamCity", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Atlassian Bamboo", "aliases": ["Bamboo CI"], "category": "devops", "case_sensitive": false}
+{"name": "ArgoCD", "aliases": ["Argo CD", "Argo-CD"], "category": "devops", "case_sensitive": false}
+{"name": "Argo Workflows", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "FluxCD", "aliases": ["Flux CD"], "category": "devops", "case_sensitive": false}
+{"name": "Spinnaker", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Tekton", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Buildkite", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "CI/CD", "aliases": ["CI/CD pipelines", "CICD", "CI-CD", "CI/CD pipeline", "Continuous Integration", "Continuous Delivery", "Continuous Deployment", "Continuous Integration/Continuous Deployment", "Continuous Integration/Continuous Delivery", "CI CD"], "category": "devops", "case_sensitive": false}
+{"name": "DevOps", "aliases": ["Dev Ops", "DevOps practices"], "category": "devops", "case_sensitive": false}
+{"name": "DevSecOps", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Site Reliability Engineering", "aliases": ["SRE", "Site Reliability"], "category": "devops", "case_sensitive": false}
+{"name": "GitOps", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Infrastructure as Code", "aliases": ["IaC", "Infrastructure-as-Code"], "category": "devops", "case_sensitive": false}
+{"name": "Prometheus", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Grafana", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Datadog", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "New Relic", "aliases": ["NewRelic"], "category": "devops", "case_sensitive": false}
+{"name": "Splunk", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "ELK Stack", "aliases": ["ELK", "Elastic Stack"], "category": "devops", "case_sensitive": false}
+{"name": "Logstash", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Kibana", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Fluentd", "aliases": ["Fluent Bit"], "category": "devops", "case_sensitive": false}
+{"name": "Jaeger", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "OpenTelemetry", "aliases": ["OTel"], "category": "devops", "case_sensitive": false}
+{"name": "Zipkin", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "PagerDuty", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Sentry", "aliases": ["Sentry.io", "sentry.io", "SENTRY.IO", "SENTRY"], "category": "devops", "case_sensitive": true}
+{"name": "Nagios", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Zabbix", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Istio", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Linkerd", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Envoy", "aliases": ["Envoy Proxy", "envoy proxy", "ENVOY PROXY"], "category": "devops", "case_sensitive": true}
+{"name": "Service Mesh", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Load Balancing", "aliases": ["Load Balancers", "Load Balancer", "ELB", "ALB"], "category": "devops", "case_sensitive": false}
+{"name": "HAProxy", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Traefik", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Observability", "aliases": ["Monitoring and Observability"], "category": "devops", "case_sensitive": false}
+{"name": "Containerization", "aliases": ["Containerisation", "Containerized applications"], "category": "devops", "case_sensitive": false}
+{"name": "Linux", "aliases": ["GNU/Linux", "Linux OS", "Linux systems"], "category": "devops", "case_sensitive": false}
+{"name": "Unix", "aliases": ["Unix systems"], "category": "devops", "case_sensitive": false}
+{"name": "Ubuntu", "aliases": ["Ubuntu Linux"], "category": "devops", "case_sensitive": false}
+{"name": "CentOS", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Red Hat Enterprise Linux", "aliases": ["RHEL", "Red Hat Linux", "RedHat"], "category": "devops", "case_sensitive": false}
+{"name": "Debian", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Fedora", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Arch Linux", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Windows Server", "aliases": ["Windows Server 2016", "Windows Server 2019", "Windows Server 2022"], "category": "devops", "case_sensitive": false}
+{"name": "Active Directory", "aliases": ["AD DS", "Windows Active Directory"], "category": "devops", "case_sensitive": false}
+{"name": "Git", "aliases": ["Git version control", "Git/GitHub"], "category": "devops", "case_sensitive": false}
+{"name": "GitHub", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "GitLab", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Bitbucket", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "SVN", "aliases": ["Subversion", "Apache Subversion"], "category": "devops", "case_sensitive": false}
+{"name": "Mercurial", "aliases": ["Mercurial SCM", "mercurial scm", "MERCURIAL SCM"], "category": "devops", "case_sensitive": true}
+{"name": "Version Control", "aliases": ["Version Control Systems", "VCS", "Source Control"], "category": "devops", "case_sensitive": false}
+{"name": "JFrog Artifactory", "aliases": ["Artifactory", "JFrog"], "category": "devops", "case_sensitive": false}
+{"name": "Nexus Repository", "aliases": ["Sonatype Nexus"], "category": "devops", "case_sensitive": false}
+{"name": "SonarQube", "aliases": ["SonarCloud", "SonarLint"], "category": "devops", "case_sensitive": false}
+{"name": "Snyk", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Dependabot", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "GNU Make", "aliases": ["Makefile", "makefile", "MAKEFILE", "Makefiles", "makefiles", "MAKEFILES", "gnu make", "GNU MAKE"], "category": "devops", "case_sensitive": true}
+{"name": "CMake", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Bazel", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Nix", "aliases": ["NixOS", "nixos", "NIXOS", "Nix flakes", "nix flakes", "NIX FLAKES", "Nix Flakes"], "category": "devops", "case_sensitive": true}
+{"name": "System Administration", "aliases": ["Sysadmin", "Systems Administration", "Linux Administration", "Linux System Administration"], "category": "devops", "case_sensitive": false}
+{"name": "Release Management", "aliases": ["Release Engineering"], "category": "devops", "case_sensitive": false}
+{"name": "Incident Management", "aliases": ["On-call", "On-Call Rotation"], "category": "devops", "case_sensitive": false}
+{"name": "Chaos Engineering", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Capacity Planning", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Disaster Recovery", "aliases": ["DR planning", "Business Continuity", "Business Continuity Planning", "BCP"], "category": "devops", "case_sensitive": false}
+{"name": "Backup and Recovery", "aliases": ["Backup & Recovery"], "category": "devops", "case_sensitive": false}
+{"name": "Kubernetes Operators", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Karpenter", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Rancher", "aliases": ["Rancher Kubernetes", "rancher kubernetes", "RANCHER KUBERNETES", "Rancher RKE", "rancher rke", "RANCHER RKE"], "category": "devops", "case_sensitive": true}
+{"name": "Podman", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "containerd", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Cron", "aliases": ["Cron jobs", "Crontab"], "category": "devops", "case_sensitive": false}
+{"name": "Systemd", "aliases": [], "category": "devops", "case_sensitive": false}
+{"name": "Computer Networking", "aliases": ["Network Engineering", "Networking fundamentals"], "category": "networking", "case_sensitive": false}
+{"name": "Network Administration", "aliases": ["Network Admin"], "category": "networking", "case_sensitive": false}
+{"name": "TCP/IP", "aliases": ["TCP", "TCP-IP"], "category": "networking", "case_sensitive": false}
+{"name": "DNS", "aliases": ["Domain Name System"], "category": "networking", "case_sensitive": false}
+{"name": "DHCP", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "HTTP", "aliases": ["HTTPS", "HTTP/2", "HTTP/3"], "category": "networking", "case_sensitive": false}
+{"name": "VPN", "aliases": ["Virtual Private Network", "IPsec"], "category": "networking", "case_sensitive": false}
+{"name": "BGP", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "OSPF", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "Cisco Networking", "aliases": ["Cisco IOS", "Cisco Routers", "Cisco Switches"], "category": "networking", "case_sensitive": false}
+{"name": "CCNA", "aliases": ["Cisco Certified Network Associate"], "category": "networking", "case_sensitive": false}
+{"name": "CCNP", "aliases": ["Cisco Certified Network Professional"], "category": "networking", "case_sensitive": false}
+{"name": "LAN/WAN", "aliases": ["LAN", "WAN"], "category": "networking", "case_sensitive": false}
+{"name": "VLANs", "aliases": ["VLAN"], "category": "networking", "case_sensitive": false}
+{"name": "SD-WAN", "aliases": ["SDWAN"], "category": "networking", "case_sensitive": false}
+{"name": "Firewalls", "aliases": ["Firewall", "Firewall Configuration", "Palo Alto Firewalls", "Fortinet"], "category": "networking", "case_sensitive": false}
+{"name": "Wi-Fi", "aliases": ["WiFi", "Wireless Networking", "WLAN"], "category": "networking", "case_sensitive": false}
+{"name": "CDN", "aliases": ["Content Delivery Network", "Content Delivery Networks"], "category": "networking", "case_sensitive": false}
+{"name": "Network Protocols", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "Socket Programming", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "Wireshark", "aliases": [], "category": "networking", "case_sensitive": false}
+{"name": "Pandas", "aliases": ["pandas library"], "category": "data", "case_sensitive": false}
+{"name": "NumPy", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "SciPy", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Matplotlib", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Seaborn", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Plotly", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Plotly Dash", "aliases": ["Dash Plotly"], "category": "data", "case_sensitive": false}
+{"name": "Jupyter", "aliases": ["Jupyter Notebook", "Jupyter Notebooks", "JupyterLab", "Jupyter Lab", "IPython"], "category": "data", "case_sensitive": false}
+{"name": "Google Colab", "aliases": ["Colab", "Colaboratory"], "category": "data", "case_sensitive": false}
+{"name": "Spark", "aliases": ["Apache Spark", "apache spark", "APACHE SPARK", "Spark SQL", "spark sql", "SPARK SQL", "Spark Streaming", "spark streaming", "SPARK STREAMING", "SPARK", "Spark MLlib", "spark mllib", "SPARK MLLIB", "Spark Structured Streaming", "spark structured streaming", "SPARK STRUCTURED STREAMING", "Apache Spark SQL", "apache spark sql", "APACHE SPARK SQL"], "category": "data", "case_sensitive": true}
+{"name": "PySpark", "aliases": ["Py Spark"], "category": "data", "case_sensitive": false}
+{"name": "Hadoop", "aliases": ["Apache Hadoop", "HDFS", "Hadoop Ecosystem"], "category": "data", "case_sensitive": false}
+{"name": "MapReduce", "aliases": ["Map Reduce"], "category": "data", "case_sensitive": false}
+{"name": "Airflow", "aliases": ["Apache Airflow", "apache airflow", "APACHE AIRFLOW", "Airflow DAGs", "airflow dags", "AIRFLOW DAGS", "AIRFLOW", "Amazon MWAA", "amazon mwaa", "AMAZON MWAA", "MWAA", "mwaa"], "category": "data", "case_sensitive": true}
+{"name": "Luigi", "aliases": ["Spotify Luigi", "spotify luigi", "SPOTIFY LUIGI"], "category": "data", "case_sensitive": true}
+{"name": "Prefect", "aliases": ["Prefect Cloud", "prefect cloud", "PREFECT CLOUD"], "category": "data", "case_sensitive": true}
+{"name": "Dagster", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "dbt", "aliases": ["data build tool", "DATA BUILD TOOL", "Data build tool", "Data Build Tool", "dbt Cloud", "dbt cloud", "DBT CLOUD", "Dbt Cloud", "dbt Core", "dbt core", "DBT CORE", "Dbt Core", "DBT Cloud", "dbt models", "DBT MODELS", "Dbt models", "Dbt Models"], "category": "data", "case_sensitive": true}
+{"name": "Fivetran", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Airbyte", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Talend", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Informatica", "aliases": ["Informatica PowerCenter"], "category": "data", "case_sensitive": false}
+{"name": "Apache NiFi", "aliases": ["NiFi"], "category": "data", "case_sensitive": false}
+{"name": "Apache Beam", "aliases": ["apache beam", "APACHE BEAM", "Beam SDK"], "category": "data", "case_sensitive": true}
+{"name": "Apache Flink", "aliases": ["Flink"], "category": "data", "case_sensitive": false}
+{"name": "Apache Storm", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Databricks", "aliases": ["Databricks Lakehouse", "Databricks Platform"], "category": "data", "case_sensitive": false}
+{"name": "ETL", "aliases": ["ELT", "ETL pipelines", "ETL pipeline", "Extract Transform Load", "ETL/ELT", "ETL processes", "ETL development"], "category": "data", "case_sensitive": false}
+{"name": "Data Pipelines", "aliases": ["Data Pipeline", "Data Pipelining"], "category": "data", "case_sensitive": false}
+{"name": "Data Warehousing", "aliases": ["Data Warehouse", "DWH", "Data Warehouses", "Enterprise Data Warehouse", "EDW"], "category": "data", "case_sensitive": false}
+{"name": "Data Lakes", "aliases": ["Data Lake", "Data Lakehouse", "Lakehouse"], "category": "data", "case_sensitive": false}
+{"name": "Data Engineering", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Modeling", "aliases": ["Data Modelling", "Dimensional Modeling", "Dimensional Modelling", "Star Schema", "Snowflake Schema"], "category": "data", "case_sensitive": false}
+{"name": "Data Analysis", "aliases": ["Data Analytics", "Data Analyses", "Analyzing data", "Data Analysing", "Data Analyzing"], "category": "data", "case_sensitive": false}
+{"name": "Data Visualization", "aliases": ["Data Visualisation", "Data Viz", "DataViz", "Data Visualizations"], "category": "data", "case_sensitive": false}
+{"name": "Data Science", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Mining", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Governance", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Quality", "aliases": ["Data Validation"], "category": "data", "case_sensitive": false}
+{"name": "Data Cleaning", "aliases": ["Data Cleansing", "Data Wrangling", "Data Munging", "Data Preparation"], "category": "data", "case_sensitive": false}
+{"name": "Big Data", "aliases": ["Big Data Analytics"], "category": "data", "case_sensitive": false}
+{"name": "Statistics", "aliases": ["Statistical Analysis", "Statistical Modeling", "Statistical Modelling", "Applied Statistics"], "category": "data", "case_sensitive": false}
+{"name": "A/B Testing", "aliases": ["AB Testing", "Split Testing", "A/B Tests", "AB Tests", "Experimentation", "A/B Experiments"], "category": "data", "case_sensitive": false}
+{"name": "Hypothesis Testing", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Regression Analysis", "aliases": ["Regression Modeling", "Linear Regression", "Logistic Regression"], "category": "data", "case_sensitive": false}
+{"name": "Time Series Analysis", "aliases": ["Time Series", "Time-Series Analysis", "Time Series Forecasting", "Time-Series Forecasting"], "category": "data", "case_sensitive": false}
+{"name": "Forecasting", "aliases": ["Demand Forecasting", "Financial Forecasting", "Sales Forecasting"], "category": "data", "case_sensitive": false}
+{"name": "Predictive Modeling", "aliases": ["Predictive Analytics", "Predictive Modelling"], "category": "data", "case_sensitive": false}
+{"name": "Tableau", "aliases": ["Tableau Desktop", "Tableau Server", "Tableau Prep", "Tableau Public"], "category": "data", "case_sensitive": false}
+{"name": "Power BI", "aliases": ["PowerBI", "Microsoft Power BI", "Power BI Desktop", "MS Power BI"], "category": "data", "case_sensitive": false}
+{"name": "Looker", "aliases": ["Looker ML", "looker ml", "LOOKER ML", "LookML", "lookml", "LOOKML", "LOOKER"], "category": "data", "case_sensitive": true}
+{"name": "Looker Studio", "aliases": ["Google Data Studio", "Data Studio", "Google Looker Studio"], "category": "data", "case_sensitive": false}
+{"name": "Qlik", "aliases": ["QlikView", "Qlik Sense", "QlikSense"], "category": "data", "case_sensitive": false}
+{"name": "Metabase", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Apache Superset", "aliases": ["apache superset", "APACHE SUPERSET", "Superset"], "category": "data", "case_sensitive": true}
+{"name": "Redash", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Sisense", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "MicroStrategy", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Excel", "aliases": ["Microsoft Excel", "microsoft excel", "MICROSOFT EXCEL", "MS Excel", "ms excel", "MS EXCEL", "EXCEL", "Advanced Excel", "advanced excel", "ADVANCED EXCEL", "Excel Spreadsheets", "excel spreadsheets", "EXCEL SPREADSHEETS", "Excel Modeling", "excel modeling", "EXCEL MODELING", "Excel Macros", "excel macros", "EXCEL MACROS"], "category": "data", "case_sensitive": true}
+{"name": "Google Sheets", "aliases": ["Google Spreadsheets", "GSheets"], "category": "data", "case_sensitive": false}
+{"name": "Pivot Tables", "aliases": ["PivotTables", "Pivot Table"], "category": "data", "case_sensitive": false}
+{"name": "VLOOKUP", "aliases": ["XLOOKUP", "HLOOKUP", "Index Match"], "category": "data", "case_sensitive": false}
+{"name": "Power Query", "aliases": ["PowerQuery", "M language"], "category": "data", "case_sensitive": false}
+{"name": "DAX", "aliases": ["Data Analysis Expressions"], "category": "data", "case_sensitive": false}
+{"name": "Power Pivot", "aliases": ["PowerPivot"], "category": "data", "case_sensitive": false}
+{"name": "SPSS", "aliases": ["IBM SPSS", "SPSS Statistics"], "category": "data", "case_sensitive": false}
+{"name": "Stata", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Alteryx", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "KNIME", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "RapidMiner", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Google Analytics", "aliases": ["GA4", "Universal Analytics", "Google Analytics 4", "GA 4"], "category": "data", "case_sensitive": false}
+{"name": "Mixpanel", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Amplitude", "aliases": ["Amplitude Analytics", "amplitude analytics", "AMPLITUDE ANALYTICS"], "category": "data", "case_sensitive": true}
+{"name": "Segment.io", "aliases": ["Twilio Segment"], "category": "data", "case_sensitive": false}
+{"name": "Heap Analytics", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Hotjar", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Adobe Analytics", "aliases": ["Omniture", "SiteCatalyst"], "category": "data", "case_sensitive": false}
+{"name": "Polars", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Dask", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Apache Arrow", "aliases": ["PyArrow"], "category": "data", "case_sensitive": false}
+{"name": "Business Intelligence", "aliases": ["business intelligence", "BUSINESS INTELLIGENCE", "BI", "BI tools", "bi tools", "BI TOOLS", "BI Tools", "BI reporting", "bi reporting", "BI REPORTING", "BI Reporting", "BI development", "bi development", "BI DEVELOPMENT", "BI Development"], "category": "data", "case_sensitive": true}
+{"name": "Data Entry", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Web Scraping", "aliases": ["Web Crawling", "Web Scrapers", "Web Scraper", "Screen Scraping"], "category": "data", "case_sensitive": false}
+{"name": "BeautifulSoup", "aliases": ["Beautiful Soup", "BS4"], "category": "data", "case_sensitive": false}
+{"name": "Scrapy", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "ggplot2", "aliases": ["ggplot"], "category": "data", "case_sensitive": false}
+{"name": "dplyr", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "tidyverse", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Shiny", "aliases": ["R Shiny", "r shiny", "R SHINY", "RShiny", "rshiny", "RSHINY", "Shiny apps", "shiny apps", "SHINY APPS", "Shiny Apps", "Shiny Dashboard", "shiny dashboard", "SHINY DASHBOARD"], "category": "data", "case_sensitive": true}
+{"name": "Data Strategy", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Master Data Management", "aliases": ["MDM"], "category": "data", "case_sensitive": false}
+{"name": "Data Catalog", "aliases": ["Data Catalogs", "Data Cataloging"], "category": "data", "case_sensitive": false}
+{"name": "Data Lineage", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Integration", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Migration", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Streaming Data", "aliases": ["Stream Processing", "Real-time Data Processing", "Real-Time Streaming"], "category": "data", "case_sensitive": false}
+{"name": "Change Data Capture", "aliases": ["Debezium"], "category": "data", "case_sensitive": false}
+{"name": "Reporting Dashboards", "aliases": ["Dashboards", "Dashboard Development", "Dashboarding"], "category": "data", "case_sensitive": false}
+{"name": "KPI Tracking", "aliases": ["KPI Reporting", "KPI Dashboards"], "category": "data", "case_sensitive": false}
+{"name": "Econometrics", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Quantitative Analysis", "aliases": ["Quant Analysis", "Quantitative Research"], "category": "data", "case_sensitive": false}
+{"name": "Survey Design", "aliases": ["Survey Analysis", "Qualtrics"], "category": "data", "case_sensitive": false}
+{"name": "Geospatial Analysis", "aliases": ["GIS", "ArcGIS", "QGIS"], "category": "data", "case_sensitive": false}
+{"name": "Operations Research", "aliases": ["Mathematical Optimization", "Linear Programming"], "category": "data", "case_sensitive": false}
+{"name": "Cohort Analysis", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Customer Segmentation", "aliases": ["Market Segmentation"], "category": "data", "case_sensitive": false}
+{"name": "Churn Analysis", "aliases": ["Churn Prediction"], "category": "data", "case_sensitive": false}
+{"name": "Marketing Mix Modeling", "aliases": ["MMM", "Media Mix Modeling"], "category": "data", "case_sensitive": false}
+{"name": "Attribution Modeling", "aliases": ["Marketing Attribution", "Multi-Touch Attribution"], "category": "data", "case_sensitive": false}
+{"name": "Product Analytics", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Data Storytelling", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Great Expectations", "aliases": [], "category": "data", "case_sensitive": false}
+{"name": "Apache Kafka Connect", "aliases": ["Kafka Connect"], "category": "data", "case_sensitive": false}
+{"name": "Machine Learning", "aliases": ["machine learning", "MACHINE LEARNING", "ML", "Machine-Learning", "machine-learning", "MACHINE-LEARNING", "ML models", "ml models", "ML MODELS", "ML Models", "ML engineering", "ml engineering", "ML ENGINEERING", "ML Engineering", "ML algorithms", "ml algorithms", "ML ALGORITHMS", "ML Algorithms", "Applied Machine Learning", "applied machine learning", "APPLIED MACHINE LEARNING"], "category": "ml", "case_sensitive": true}
+{"name": "Deep Learning", "aliases": ["Deep Neural Networks", "DNN", "DNNs", "Deep-Learning"], "category": "ml", "case_sensitive": false}
+{"name": "NLP", "aliases": ["Natural Language Processing", "Natural-Language Processing", "Natural Language Understanding", "NLU"], "category": "ml", "case_sensitive": false}
+{"name": "Computer Vision", "aliases": ["Machine Vision", "Image Recognition"], "category": "ml", "case_sensitive": false}
+{"name": "Artificial Intelligence", "aliases": ["artificial intelligence", "ARTIFICIAL INTELLIGENCE", "AI", "A.I.", "AI/ML", "ai/ml", "Applied AI", "applied ai", "APPLIED AI"], "category": "ml", "case_sensitive": true}
+{"name": "Generative AI", "aliases": ["GenAI", "Gen AI", "Generative Artificial Intelligence", "Gen-AI"], "category": "ml", "case_sensitive": false}
+{"name": "Large Language Models", "aliases": ["large language models", "LARGE LANGUAGE MODELS", "Large Language Model", "large language model", "LARGE LANGUAGE MODEL", "LLMs", "LLM", "LLM applications", "llm applications", "LLM APPLICATIONS", "LLM Applications", "LLM fine-tuning", "llm fine-tuning", "LLM FINE-TUNING", "LLM Fine-tuning", "LLM Ops", "llm ops", "LLM OPS", "LLMOps", "llmops", "LLMOPS"], "category": "ml", "case_sensitive": true}
+{"name": "Prompt Engineering", "aliases": ["Prompt Design"], "category": "ml", "case_sensitive": false}
+{"name": "RAG", "aliases": ["Retrieval-Augmented Generation", "retrieval-augmented generation", "RETRIEVAL-AUGMENTED GENERATION", "Retrieval Augmented Generation", "retrieval augmented generation", "RETRIEVAL AUGMENTED GENERATION", "RAG pipelines", "rag pipelines", "RAG PIPELINES", "RAG Pipelines", "RAG pipeline", "rag pipeline", "RAG PIPELINE", "RAG Pipeline"], "category": "ml", "case_sensitive": true}
+{"name": "LangChain", "aliases": ["Lang Chain", "LangGraph"], "category": "ml", "case_sensitive": false}
+{"name": "LlamaIndex", "aliases": ["Llama Index", "GPT Index"], "category": "ml", "case_sensitive": false}
+{"name": "Hugging Face", "aliases": ["HuggingFace", "Hugging Face Transformers", "HF Transformers", "Hugging Face Hub"], "category": "ml", "case_sensitive": false}
+{"name": "OpenAI API", "aliases": ["OpenAI", "OpenAI GPT", "GPT-4", "GPT-3", "GPT-4o", "ChatGPT API"], "category": "ml", "case_sensitive": false}
+{"name": "Anthropic Claude API", "aliases": ["Claude API", "Anthropic API"], "category": "ml", "case_sensitive": false}
+{"name": "PyTorch", "aliases": ["PyTorch Geometric"], "category": "ml", "case_sensitive": false}
+{"name": "PyTorch Lightning", "aliases": ["Lightning AI"], "category": "ml", "case_sensitive": false}
+{"name": "TensorFlow", "aliases": ["TensorFlow 2", "TF2", "Tensor Flow", "TensorFlow 2.x"], "category": "ml", "case_sensitive": false}
+{"name": "TensorFlow Lite", "aliases": ["TFLite", "TF Lite"], "category": "ml", "case_sensitive": false}
+{"name": "Keras", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "scikit-learn", "aliases": ["sklearn", "scikit learn", "Scikit", "scikitlearn"], "category": "ml", "case_sensitive": false}
+{"name": "XGBoost", "aliases": ["XG Boost"], "category": "ml", "case_sensitive": false}
+{"name": "LightGBM", "aliases": ["Light GBM"], "category": "ml", "case_sensitive": false}
+{"name": "CatBoost", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "JAX", "aliases": ["Google JAX", "google jax", "GOOGLE JAX"], "category": "ml", "case_sensitive": true}
+{"name": "OpenCV", "aliases": ["Open CV", "OpenCV2", "cv2"], "category": "ml", "case_sensitive": false}
+{"name": "YOLO", "aliases": ["YOLOv5", "yolov5", "YOLOV5", "YOLOv8", "yolov8", "YOLOV8", "YOLOv7", "yolov7", "YOLOV7", "YOLOv3", "yolov3", "YOLOV3", "YOLOv4", "yolov4", "YOLOV4", "YOLOv11", "yolov11", "YOLOV11"], "category": "ml", "case_sensitive": true}
+{"name": "spaCy", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "NLTK", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Gensim", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "BERT", "aliases": ["RoBERTa", "roberta", "ROBERTA", "DistilBERT", "distilbert", "DISTILBERT", "BERT models", "bert models", "BERT MODELS", "BERT Models"], "category": "ml", "case_sensitive": true}
+{"name": "Word2Vec", "aliases": ["GloVe embeddings", "FastText"], "category": "ml", "case_sensitive": false}
+{"name": "Reinforcement Learning", "aliases": ["Deep Reinforcement Learning", "RLHF"], "category": "ml", "case_sensitive": false}
+{"name": "Supervised Learning", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Unsupervised Learning", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Neural Networks", "aliases": ["Neural Network", "Artificial Neural Networks", "ANNs"], "category": "ml", "case_sensitive": false}
+{"name": "Convolutional Neural Networks", "aliases": ["convolutional neural networks", "CONVOLUTIONAL NEURAL NETWORKS", "Convolutional Neural Network", "convolutional neural network", "CONVOLUTIONAL NEURAL NETWORK", "CNN", "CNNs", "ConvNets", "convnets", "CONVNETS"], "category": "ml", "case_sensitive": true}
+{"name": "Recurrent Neural Networks", "aliases": ["recurrent neural networks", "RECURRENT NEURAL NETWORKS", "Recurrent Neural Network", "recurrent neural network", "RECURRENT NEURAL NETWORK", "RNN", "RNNs"], "category": "ml", "case_sensitive": true}
+{"name": "LSTM", "aliases": ["LSTMs", "Long Short-Term Memory"], "category": "ml", "case_sensitive": false}
+{"name": "Transformers architecture", "aliases": ["Transformer models", "Transformer architecture"], "category": "ml", "case_sensitive": false}
+{"name": "GANs", "aliases": ["Generative Adversarial Networks", "GAN", "Generative Adversarial Network"], "category": "ml", "case_sensitive": false}
+{"name": "Diffusion Models", "aliases": ["Stable Diffusion"], "category": "ml", "case_sensitive": false}
+{"name": "MLOps", "aliases": ["ML Ops", "Machine Learning Operations"], "category": "ml", "case_sensitive": false}
+{"name": "MLflow", "aliases": ["ML flow"], "category": "ml", "case_sensitive": false}
+{"name": "Kubeflow", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Weights & Biases", "aliases": ["W&B", "wandb", "Weights and Biases"], "category": "ml", "case_sensitive": false}
+{"name": "ONNX", "aliases": ["ONNX Runtime"], "category": "ml", "case_sensitive": false}
+{"name": "TensorRT", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "NVIDIA Triton", "aliases": ["Triton Inference Server"], "category": "ml", "case_sensitive": false}
+{"name": "Model Deployment", "aliases": ["Model Serving", "ML Model Deployment"], "category": "ml", "case_sensitive": false}
+{"name": "Feature Engineering", "aliases": ["Feature Selection", "Feature Extraction"], "category": "ml", "case_sensitive": false}
+{"name": "Feature Stores", "aliases": ["Feature Store", "Feast feature store"], "category": "ml", "case_sensitive": false}
+{"name": "Recommender Systems", "aliases": ["Recommendation Systems", "Recommendation Engines", "Recommendation Engine", "Recommender System", "Recommendation System"], "category": "ml", "case_sensitive": false}
+{"name": "Anomaly Detection", "aliases": ["Outlier Detection", "Fraud Detection"], "category": "ml", "case_sensitive": false}
+{"name": "Classification Models", "aliases": ["Classification Algorithms"], "category": "ml", "case_sensitive": false}
+{"name": "Clustering", "aliases": ["K-Means", "K-means Clustering", "Clustering Algorithms"], "category": "ml", "case_sensitive": false}
+{"name": "Speech Recognition", "aliases": ["Automatic Speech Recognition", "Speech-to-Text"], "category": "ml", "case_sensitive": false}
+{"name": "Text-to-Speech", "aliases": ["TTS", "Speech Synthesis"], "category": "ml", "case_sensitive": false}
+{"name": "Image Processing", "aliases": ["Image Analysis"], "category": "ml", "case_sensitive": false}
+{"name": "Object Detection", "aliases": ["Image Segmentation", "Semantic Segmentation", "Instance Segmentation"], "category": "ml", "case_sensitive": false}
+{"name": "Sentiment Analysis", "aliases": ["Opinion Mining"], "category": "ml", "case_sensitive": false}
+{"name": "Named Entity Recognition", "aliases": ["NER"], "category": "ml", "case_sensitive": false}
+{"name": "Text Classification", "aliases": ["Document Classification"], "category": "ml", "case_sensitive": false}
+{"name": "Topic Modeling", "aliases": ["Topic Modelling", "LDA"], "category": "ml", "case_sensitive": false}
+{"name": "Bayesian Statistics", "aliases": ["Bayesian Inference", "Bayesian Methods", "Bayesian Modeling"], "category": "ml", "case_sensitive": false}
+{"name": "Semantic Search", "aliases": ["Vector Search", "Similarity Search"], "category": "ml", "case_sensitive": false}
+{"name": "Information Retrieval", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Knowledge Graphs", "aliases": ["Knowledge Graph"], "category": "ml", "case_sensitive": false}
+{"name": "Graph Neural Networks", "aliases": ["GNN", "GNNs"], "category": "ml", "case_sensitive": false}
+{"name": "AutoML", "aliases": ["Auto ML"], "category": "ml", "case_sensitive": false}
+{"name": "Embeddings", "aliases": ["Text Embeddings", "Vector Embeddings", "Sentence Transformers", "Sentence-Transformers"], "category": "ml", "case_sensitive": false}
+{"name": "Fine-Tuning LLMs", "aliases": ["LoRA", "QLoRA", "PEFT", "Model Fine-tuning"], "category": "ml", "case_sensitive": false}
+{"name": "AI Agents", "aliases": ["Agentic AI", "Autonomous Agents", "LLM Agents", "Multi-Agent Systems"], "category": "ml", "case_sensitive": false}
+{"name": "Explainable AI", "aliases": ["XAI", "SHAP", "LIME explanations"], "category": "ml", "case_sensitive": false}
+{"name": "Ensemble Methods", "aliases": ["Random Forest", "Random Forests", "Gradient Boosting", "Decision Trees"], "category": "ml", "case_sensitive": false}
+{"name": "Support Vector Machines", "aliases": ["SVM", "SVMs"], "category": "ml", "case_sensitive": false}
+{"name": "Natural Language Generation", "aliases": ["NLG"], "category": "ml", "case_sensitive": false}
+{"name": "Optical Character Recognition", "aliases": ["OCR", "Tesseract"], "category": "ml", "case_sensitive": false}
+{"name": "Data Labeling", "aliases": ["Data Annotation", "Labelbox", "Label Studio"], "category": "ml", "case_sensitive": false}
+{"name": "Model Evaluation", "aliases": ["Model Validation", "Cross-Validation"], "category": "ml", "case_sensitive": false}
+{"name": "Hyperparameter Tuning", "aliases": ["Hyperparameter Optimization", "Optuna"], "category": "ml", "case_sensitive": false}
+{"name": "Statistical Learning", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Pattern Recognition", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Ollama", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "vLLM", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "GLiNER", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Gradio", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Streamlit", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "CrewAI", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "AutoGen", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Semantic Kernel", "aliases": [], "category": "ml", "case_sensitive": false}
+{"name": "Model Context Protocol", "aliases": ["MCP servers"], "category": "ml", "case_sensitive": false}
+{"name": "Unit Testing", "aliases": ["Unit Tests", "Unit Test"], "category": "testing", "case_sensitive": false}
+{"name": "Integration Testing", "aliases": ["Integration Tests"], "category": "testing", "case_sensitive": false}
+{"name": "End-to-End Testing", "aliases": ["E2E Testing", "E2E", "End to End Testing", "E2E Tests", "End-to-End Tests"], "category": "testing", "case_sensitive": false}
+{"name": "Test Automation", "aliases": ["Automated Testing", "Automation Testing", "Test Automation Frameworks"], "category": "testing", "case_sensitive": false}
+{"name": "Manual Testing", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Quality Assurance", "aliases": ["quality assurance", "QUALITY ASSURANCE", "QA", "QA Testing", "qa testing", "QA TESTING", "Software Quality Assurance", "software quality assurance", "SOFTWARE QUALITY ASSURANCE", "QA Automation", "qa automation", "QA AUTOMATION"], "category": "testing", "case_sensitive": true}
+{"name": "TDD", "aliases": ["Test-Driven Development", "Test Driven Development"], "category": "testing", "case_sensitive": false}
+{"name": "BDD", "aliases": ["Behavior-Driven Development", "Behaviour-Driven Development", "Behavior Driven Development"], "category": "testing", "case_sensitive": false}
+{"name": "Jest", "aliases": ["Jest.js"], "category": "testing", "case_sensitive": false}
+{"name": "Mocha", "aliases": ["Mocha.js", "mocha.js", "MOCHA.JS", "MochaJS", "mochajs", "MOCHAJS"], "category": "testing", "case_sensitive": true}
+{"name": "Jasmine", "aliases": ["Jasmine.js", "jasmine.js", "JASMINE.JS", "JasmineJS", "jasminejs", "JASMINEJS"], "category": "testing", "case_sensitive": true}
+{"name": "Cypress", "aliases": ["Cypress.io", "cypress.io", "CYPRESS.IO", "CYPRESS"], "category": "testing", "case_sensitive": true}
+{"name": "Playwright", "aliases": ["Playwright Test", "playwright test", "PLAYWRIGHT TEST", "Microsoft Playwright", "microsoft playwright", "MICROSOFT PLAYWRIGHT"], "category": "testing", "case_sensitive": true}
+{"name": "Selenium", "aliases": ["Selenium WebDriver", "WebDriver", "Selenium Grid"], "category": "testing", "case_sensitive": false}
+{"name": "Puppeteer", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "pytest", "aliases": ["py.test"], "category": "testing", "case_sensitive": false}
+{"name": "unittest", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "JUnit", "aliases": ["JUnit 5", "JUnit5"], "category": "testing", "case_sensitive": false}
+{"name": "TestNG", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Mockito", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "RSpec", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Cucumber", "aliases": ["Cucumber BDD", "cucumber bdd", "CUCUMBER BDD", "Gherkin", "gherkin", "GHERKIN"], "category": "testing", "case_sensitive": true}
+{"name": "Postman", "aliases": ["Postman API", "postman api", "POSTMAN API", "Postman Collections", "postman collections", "POSTMAN COLLECTIONS", "POSTMAN"], "category": "testing", "case_sensitive": true}
+{"name": "SoapUI", "aliases": ["Soap UI"], "category": "testing", "case_sensitive": false}
+{"name": "JMeter", "aliases": ["Apache JMeter"], "category": "testing", "case_sensitive": false}
+{"name": "LoadRunner", "aliases": ["Micro Focus LoadRunner"], "category": "testing", "case_sensitive": false}
+{"name": "Gatling", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "k6", "aliases": ["Grafana k6"], "category": "testing", "case_sensitive": false}
+{"name": "Appium", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Vitest", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "React Testing Library", "aliases": ["Testing Library"], "category": "testing", "case_sensitive": false}
+{"name": "Enzyme.js", "aliases": ["Enzyme testing"], "category": "testing", "case_sensitive": false}
+{"name": "XCTest", "aliases": ["XCUITest"], "category": "testing", "case_sensitive": false}
+{"name": "Robot Framework", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Performance Testing", "aliases": ["Load Testing", "Stress Testing"], "category": "testing", "case_sensitive": false}
+{"name": "Regression Testing", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "API Testing", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "TestRail", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Katalon", "aliases": ["Katalon Studio"], "category": "testing", "case_sensitive": false}
+{"name": "Android Espresso", "aliases": ["Espresso UI testing"], "category": "testing", "case_sensitive": false}
+{"name": "Contract Testing", "aliases": ["Pact testing", "Consumer-Driven Contracts"], "category": "testing", "case_sensitive": false}
+{"name": "Mutation Testing", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "Property-Based Testing", "aliases": ["Hypothesis testing library"], "category": "testing", "case_sensitive": false}
+{"name": "Test Planning", "aliases": ["Test Plans", "Test Cases", "Test Case Design"], "category": "testing", "case_sensitive": false}
+{"name": "Smoke Testing", "aliases": [], "category": "testing", "case_sensitive": false}
+{"name": "User Acceptance Testing", "aliases": ["UAT"], "category": "testing", "case_sensitive": false}
+{"name": "Cybersecurity", "aliases": ["Cyber Security", "Cyber-security"], "category": "security", "case_sensitive": false}
+{"name": "Information Security", "aliases": ["InfoSec", "IT Security"], "category": "security", "case_sensitive": false}
+{"name": "Network Security", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Application Security", "aliases": ["AppSec", "Web Application Security"], "category": "security", "case_sensitive": false}
+{"name": "Cloud Security", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Penetration Testing", "aliases": ["Pen Testing", "Pentesting", "Pentest", "Penetration Tests", "Ethical Hacking"], "category": "security", "case_sensitive": false}
+{"name": "Vulnerability Assessment", "aliases": ["Vulnerability Management", "Vulnerability Scanning"], "category": "security", "case_sensitive": false}
+{"name": "SIEM", "aliases": ["Security Information and Event Management"], "category": "security", "case_sensitive": false}
+{"name": "Security Operations", "aliases": ["SOC", "Security Operations Center", "SecOps"], "category": "security", "case_sensitive": false}
+{"name": "Incident Response", "aliases": ["Security Incident Response"], "category": "security", "case_sensitive": false}
+{"name": "Threat Modeling", "aliases": ["Threat Modelling"], "category": "security", "case_sensitive": false}
+{"name": "Threat Intelligence", "aliases": ["Threat Hunting"], "category": "security", "case_sensitive": false}
+{"name": "OWASP", "aliases": ["OWASP Top 10"], "category": "security", "case_sensitive": false}
+{"name": "Burp Suite", "aliases": ["BurpSuite"], "category": "security", "case_sensitive": false}
+{"name": "Metasploit", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Nmap", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Kali Linux", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Cryptography", "aliases": ["Encryption"], "category": "security", "case_sensitive": false}
+{"name": "PKI", "aliases": ["Public Key Infrastructure"], "category": "security", "case_sensitive": false}
+{"name": "Zero Trust", "aliases": ["Zero Trust Architecture"], "category": "security", "case_sensitive": false}
+{"name": "IAM", "aliases": ["Identity and Access Management", "Identity Management", "Access Management"], "category": "security", "case_sensitive": false}
+{"name": "Okta", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "CrowdStrike", "aliases": ["CrowdStrike Falcon"], "category": "security", "case_sensitive": false}
+{"name": "ISO 27001", "aliases": ["ISO/IEC 27001"], "category": "security", "case_sensitive": false}
+{"name": "SOC 2", "aliases": ["SOC2", "SOC 2 Type II"], "category": "security", "case_sensitive": false}
+{"name": "GDPR", "aliases": ["General Data Protection Regulation"], "category": "security", "case_sensitive": false}
+{"name": "HIPAA", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "PCI DSS", "aliases": ["PCI-DSS", "PCI Compliance"], "category": "security", "case_sensitive": false}
+{"name": "NIST Cybersecurity Framework", "aliases": ["NIST CSF", "NIST 800-53", "NIST"], "category": "security", "case_sensitive": false}
+{"name": "CISSP", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "CEH", "aliases": ["Certified Ethical Hacker"], "category": "security", "case_sensitive": false}
+{"name": "CompTIA Security+", "aliases": ["Security+", "Security Plus"], "category": "security", "case_sensitive": false}
+{"name": "CompTIA A+", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "CompTIA Network+", "aliases": ["Network+"], "category": "security", "case_sensitive": false}
+{"name": "CISM", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "OSCP", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Malware Analysis", "aliases": ["Reverse Engineering"], "category": "security", "case_sensitive": false}
+{"name": "Digital Forensics", "aliases": ["Computer Forensics"], "category": "security", "case_sensitive": false}
+{"name": "Single Sign-On", "aliases": ["SSO"], "category": "security", "case_sensitive": false}
+{"name": "Multi-Factor Authentication", "aliases": ["2FA", "Two-Factor Authentication"], "category": "security", "case_sensitive": false}
+{"name": "Endpoint Security", "aliases": ["EDR", "Endpoint Detection and Response"], "category": "security", "case_sensitive": false}
+{"name": "Data Privacy", "aliases": ["Privacy Compliance", "CCPA"], "category": "security", "case_sensitive": false}
+{"name": "Security Audits", "aliases": ["Security Auditing"], "category": "security", "case_sensitive": false}
+{"name": "Secure Coding", "aliases": ["Secure Software Development"], "category": "security", "case_sensitive": false}
+{"name": "DLP", "aliases": ["Data Loss Prevention"], "category": "security", "case_sensitive": false}
+{"name": "Intrusion Detection", "aliases": ["IDS/IPS", "IDS", "IPS"], "category": "security", "case_sensitive": false}
+{"name": "SOX Compliance", "aliases": ["Sarbanes-Oxley", "SOX 404"], "category": "security", "case_sensitive": false}
+{"name": "FedRAMP", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Security Clearance", "aliases": [], "category": "security", "case_sensitive": false}
+{"name": "Jira", "aliases": ["Atlassian Jira", "Jira Software", "Jira Service Management"], "category": "tool", "case_sensitive": false}
+{"name": "Confluence", "aliases": ["Atlassian Confluence", "atlassian confluence", "ATLASSIAN CONFLUENCE", "CONFLUENCE"], "category": "tool", "case_sensitive": true}
+{"name": "Trello", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Asana", "aliases": ["Asana project management", "asana project management", "ASANA PROJECT MANAGEMENT", "Asana Project Management"], "category": "tool", "case_sensitive": true}
+{"name": "Notion", "aliases": ["Notion.so", "notion.so", "NOTION.SO", "Notion AI", "notion ai", "NOTION AI"], "category": "tool", "case_sensitive": true}
+{"name": "Monday.com", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "ClickUp", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Slack", "aliases": ["Slack API", "slack api", "SLACK API", "SLACK"], "category": "tool", "case_sensitive": true}
+{"name": "Microsoft Teams", "aliases": ["MS Teams"], "category": "tool", "case_sensitive": false}
+{"name": "Microsoft Office", "aliases": ["MS Office", "Microsoft Office Suite", "Office 365", "Microsoft 365", "M365", "O365", "MS Office Suite"], "category": "tool", "case_sensitive": false}
+{"name": "Microsoft Word", "aliases": ["MS Word"], "category": "tool", "case_sensitive": false}
+{"name": "PowerPoint", "aliases": ["Microsoft PowerPoint", "MS PowerPoint"], "category": "tool", "case_sensitive": false}
+{"name": "Microsoft Outlook", "aliases": ["MS Outlook"], "category": "tool", "case_sensitive": false}
+{"name": "Microsoft Project", "aliases": ["MS Project"], "category": "tool", "case_sensitive": false}
+{"name": "Visio", "aliases": ["Microsoft Visio", "MS Visio"], "category": "tool", "case_sensitive": false}
+{"name": "SharePoint", "aliases": ["Microsoft SharePoint", "SharePoint Online"], "category": "tool", "case_sensitive": false}
+{"name": "Power Automate", "aliases": ["Microsoft Flow", "Microsoft Power Automate"], "category": "tool", "case_sensitive": false}
+{"name": "Power Apps", "aliases": ["PowerApps", "Microsoft Power Apps"], "category": "tool", "case_sensitive": false}
+{"name": "Power Platform", "aliases": ["Microsoft Power Platform"], "category": "tool", "case_sensitive": false}
+{"name": "Google Workspace", "aliases": ["G Suite", "GSuite", "Google Docs", "Google Suite", "Google Drive"], "category": "tool", "case_sensitive": false}
+{"name": "VS Code", "aliases": ["Visual Studio Code", "VSCode"], "category": "tool", "case_sensitive": false}
+{"name": "Visual Studio", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "IntelliJ IDEA", "aliases": ["IntelliJ"], "category": "tool", "case_sensitive": false}
+{"name": "Eclipse", "aliases": ["Eclipse IDE", "eclipse ide", "ECLIPSE IDE"], "category": "tool", "case_sensitive": true}
+{"name": "PyCharm", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Xcode", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Android Studio", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Vim", "aliases": ["Neovim", "neovim", "NEOVIM", "NeoVim", "VIM"], "category": "tool", "case_sensitive": true}
+{"name": "Emacs", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "npm", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Yarn", "aliases": ["Yarn package manager", "yarn package manager", "YARN PACKAGE MANAGER", "Yarn Package Manager"], "category": "tool", "case_sensitive": true}
+{"name": "pnpm", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Conda", "aliases": ["Anaconda", "Miniconda"], "category": "tool", "case_sensitive": false}
+{"name": "Airtable", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Zapier", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Make.com", "aliases": ["Integromat"], "category": "tool", "case_sensitive": false}
+{"name": "n8n", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "HubSpot", "aliases": ["HubSpot CRM"], "category": "tool", "case_sensitive": false}
+{"name": "Salesforce", "aliases": ["SFDC", "Salesforce CRM", "Salesforce.com", "Salesforce Sales Cloud", "Salesforce Service Cloud"], "category": "tool", "case_sensitive": false}
+{"name": "Zendesk", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Intercom", "aliases": ["Intercom.io", "intercom.io", "INTERCOM.IO"], "category": "tool", "case_sensitive": true}
+{"name": "Freshdesk", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "ServiceNow", "aliases": ["Service Now"], "category": "tool", "case_sensitive": false}
+{"name": "SAP", "aliases": ["SAP ERP", "sap erp", "S/4HANA", "s/4hana", "SAP ECC", "sap ecc", "SAP FICO", "sap fico", "SAP MM", "sap mm", "SAP SD", "sap sd"], "category": "tool", "case_sensitive": true}
+{"name": "SAP HANA", "aliases": ["SAP S/4 HANA"], "category": "tool", "case_sensitive": false}
+{"name": "NetSuite", "aliases": ["Oracle NetSuite"], "category": "tool", "case_sensitive": false}
+{"name": "Oracle E-Business Suite", "aliases": ["Oracle EBS"], "category": "tool", "case_sensitive": false}
+{"name": "QuickBooks", "aliases": ["QuickBooks Online", "QBO", "Intuit QuickBooks"], "category": "tool", "case_sensitive": false}
+{"name": "Xero", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Workday", "aliases": ["Workday HCM", "workday hcm", "WORKDAY HCM", "Workday HRIS", "workday hris", "WORKDAY HRIS", "WORKDAY"], "category": "tool", "case_sensitive": true}
+{"name": "BambooHR", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "ADP", "aliases": ["ADP Workforce Now"], "category": "tool", "case_sensitive": false}
+{"name": "Greenhouse ATS", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Lever ATS", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Applicant Tracking Systems", "aliases": ["ATS"], "category": "tool", "case_sensitive": false}
+{"name": "Marketo", "aliases": ["Adobe Marketo"], "category": "tool", "case_sensitive": false}
+{"name": "Mailchimp", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Hootsuite", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Sprout Social", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Google Ads", "aliases": ["Google AdWords", "AdWords"], "category": "tool", "case_sensitive": false}
+{"name": "Facebook Ads", "aliases": ["Meta Ads", "Facebook Ads Manager", "Meta Ads Manager"], "category": "tool", "case_sensitive": false}
+{"name": "LinkedIn Ads", "aliases": ["LinkedIn Campaign Manager"], "category": "tool", "case_sensitive": false}
+{"name": "SEMrush", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Ahrefs", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Moz Pro", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Screaming Frog", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Google Tag Manager", "aliases": ["Tag Manager"], "category": "tool", "case_sensitive": false}
+{"name": "Google Search Console", "aliases": ["Search Console"], "category": "tool", "case_sensitive": false}
+{"name": "Canva", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Figma", "aliases": ["Figma Design", "FigJam"], "category": "tool", "case_sensitive": false}
+{"name": "Sketch", "aliases": ["Sketch App", "sketch app", "SKETCH APP", "Sketch.app", "sketch.app", "SKETCH.APP", "SKETCH"], "category": "tool", "case_sensitive": true}
+{"name": "Adobe XD", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Adobe Photoshop", "aliases": ["Photoshop"], "category": "tool", "case_sensitive": false}
+{"name": "Adobe Illustrator", "aliases": ["adobe illustrator", "ADOBE ILLUSTRATOR", "Illustrator"], "category": "tool", "case_sensitive": true}
+{"name": "Adobe InDesign", "aliases": ["InDesign"], "category": "tool", "case_sensitive": false}
+{"name": "Adobe Premiere Pro", "aliases": ["Premiere Pro", "Adobe Premiere"], "category": "tool", "case_sensitive": false}
+{"name": "Adobe After Effects", "aliases": ["adobe after effects", "ADOBE AFTER EFFECTS", "After Effects", "AFTER EFFECTS"], "category": "tool", "case_sensitive": true}
+{"name": "Adobe Creative Suite", "aliases": ["Adobe Creative Cloud", "Adobe CC", "Creative Cloud", "Adobe Suite"], "category": "tool", "case_sensitive": false}
+{"name": "Adobe Lightroom", "aliases": ["Lightroom"], "category": "tool", "case_sensitive": false}
+{"name": "Adobe Acrobat", "aliases": ["Acrobat Pro"], "category": "tool", "case_sensitive": false}
+{"name": "Final Cut Pro", "aliases": ["Final Cut", "FCPX"], "category": "tool", "case_sensitive": false}
+{"name": "DaVinci Resolve", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Blender", "aliases": ["Blender 3D", "blender 3d", "BLENDER 3D", "BLENDER"], "category": "tool", "case_sensitive": true}
+{"name": "Autodesk Maya", "aliases": ["Maya 3D"], "category": "tool", "case_sensitive": false}
+{"name": "3ds Max", "aliases": ["3D Studio Max", "Autodesk 3ds Max"], "category": "tool", "case_sensitive": false}
+{"name": "AutoCAD", "aliases": ["Auto CAD"], "category": "tool", "case_sensitive": false}
+{"name": "SolidWorks", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Revit", "aliases": ["Autodesk Revit"], "category": "tool", "case_sensitive": false}
+{"name": "Fusion 360", "aliases": ["Autodesk Fusion 360"], "category": "tool", "case_sensitive": false}
+{"name": "CATIA", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "ANSYS", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Unity", "aliases": ["Unity3D", "unity3d", "UNITY3D", "Unity 3D", "unity 3d", "UNITY 3D", "Unity Engine", "unity engine", "UNITY ENGINE", "Unity game engine", "unity game engine", "UNITY GAME ENGINE", "Unity Game Engine", "UNITY"], "category": "tool", "case_sensitive": true}
+{"name": "Unreal Engine", "aliases": ["UE4", "UE5", "Unreal Engine 5", "Unreal Engine 4"], "category": "tool", "case_sensitive": false}
+{"name": "Godot", "aliases": ["Godot Engine"], "category": "tool", "case_sensitive": false}
+{"name": "InVision", "aliases": ["InVision Studio"], "category": "tool", "case_sensitive": false}
+{"name": "Zeplin", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Framer", "aliases": ["Framer Motion", "framer motion", "FRAMER MOTION", "Framer.com", "framer.com", "FRAMER.COM"], "category": "tool", "case_sensitive": true}
+{"name": "Miro", "aliases": ["Miro Board"], "category": "tool", "case_sensitive": false}
+{"name": "Lucidchart", "aliases": ["Lucid Chart"], "category": "tool", "case_sensitive": false}
+{"name": "Balsamiq", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Axure", "aliases": ["Axure RP"], "category": "tool", "case_sensitive": false}
+{"name": "Webflow", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Procreate", "aliases": ["Procreate app", "procreate app", "PROCREATE APP", "Procreate App"], "category": "tool", "case_sensitive": true}
+{"name": "Simulink", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "LabVIEW", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Arduino", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Raspberry Pi", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "LaTeX", "aliases": ["LATEX", "Overleaf", "overleaf", "OVERLEAF"], "category": "tool", "case_sensitive": true}
+{"name": "Bloomberg Terminal", "aliases": ["Bloomberg Professional"], "category": "tool", "case_sensitive": false}
+{"name": "Calendly", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "DocuSign", "aliases": [], "category": "tool", "case_sensitive": false}
+{"name": "Tally ERP", "aliases": ["Tally Prime", "TallyPrime"], "category": "tool", "case_sensitive": false}
+{"name": "SAP Concur", "aliases": ["Concur Expense"], "category": "tool", "case_sensitive": false}
+{"name": "UI Design", "aliases": ["UI", "User Interface Design", "User Interface", "UI Development"], "category": "design", "case_sensitive": false}
+{"name": "UX Design", "aliases": ["UX", "User Experience Design", "User Experience"], "category": "design", "case_sensitive": false}
+{"name": "User Research", "aliases": ["UX Research", "User Interviews", "Design Research"], "category": "design", "case_sensitive": false}
+{"name": "Usability Testing", "aliases": ["Usability Studies", "User Testing"], "category": "design", "case_sensitive": false}
+{"name": "Wireframing", "aliases": ["Wireframes", "Wireframe"], "category": "design", "case_sensitive": false}
+{"name": "Prototyping", "aliases": ["Rapid Prototyping", "Prototypes", "Interactive Prototypes"], "category": "design", "case_sensitive": false}
+{"name": "Interaction Design", "aliases": ["IxD"], "category": "design", "case_sensitive": false}
+{"name": "Visual Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Graphic Design", "aliases": ["Graphic Designing"], "category": "design", "case_sensitive": false}
+{"name": "Product Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Design Systems", "aliases": ["Design System", "Component Libraries", "Component Library"], "category": "design", "case_sensitive": false}
+{"name": "Information Architecture", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Typography", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Branding", "aliases": ["Brand Identity", "Brand Design", "Visual Identity"], "category": "design", "case_sensitive": false}
+{"name": "Motion Design", "aliases": ["Motion Graphics"], "category": "design", "case_sensitive": false}
+{"name": "Web Design", "aliases": ["Website Design"], "category": "design", "case_sensitive": false}
+{"name": "Human-Centered Design", "aliases": ["Human Centered Design", "User-Centered Design", "User Centered Design", "UCD"], "category": "design", "case_sensitive": false}
+{"name": "Customer Journey Mapping", "aliases": ["Journey Mapping", "User Journey Mapping", "User Journeys", "Customer Journeys"], "category": "design", "case_sensitive": false}
+{"name": "Persona Development", "aliases": ["User Personas", "Personas"], "category": "design", "case_sensitive": false}
+{"name": "Video Editing", "aliases": ["Video Production"], "category": "design", "case_sensitive": false}
+{"name": "3D Modeling", "aliases": ["3D Modelling", "3D Design"], "category": "design", "case_sensitive": false}
+{"name": "Illustration", "aliases": ["Digital Illustration"], "category": "design", "case_sensitive": false}
+{"name": "Logo Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Print Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Mobile UI Design", "aliases": ["Mobile Design", "App Design"], "category": "design", "case_sensitive": false}
+{"name": "Heuristic Evaluation", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Card Sorting", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Design Critique", "aliases": ["Design Reviews"], "category": "design", "case_sensitive": false}
+{"name": "Storyboarding", "aliases": ["Storyboards"], "category": "design", "case_sensitive": false}
+{"name": "Photo Editing", "aliases": ["Photo Retouching", "Image Editing"], "category": "design", "case_sensitive": false}
+{"name": "Animation", "aliases": ["2D Animation", "3D Animation"], "category": "design", "case_sensitive": false}
+{"name": "Packaging Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Industrial Design", "aliases": [], "category": "design", "case_sensitive": false}
+{"name": "Agile", "aliases": ["Agile Methodology", "Agile Methodologies", "Agile Development", "Agile Software Development", "Agile Practices", "Agile Project Management"], "category": "methodology", "case_sensitive": false}
+{"name": "Scrum", "aliases": ["Scrum Methodology", "Scrum Framework"], "category": "methodology", "case_sensitive": false}
+{"name": "Kanban", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Lean Methodology", "aliases": ["Lean Principles", "Lean Startup", "Lean Thinking"], "category": "methodology", "case_sensitive": false}
+{"name": "Waterfall", "aliases": ["Waterfall Methodology", "Waterfall Model"], "category": "methodology", "case_sensitive": false}
+{"name": "SAFe", "aliases": ["Scaled Agile Framework", "scaled agile framework", "SCALED AGILE FRAMEWORK", "Scaled Agile", "scaled agile", "SCALED AGILE"], "category": "methodology", "case_sensitive": true}
+{"name": "Six Sigma", "aliases": ["Lean Six Sigma", "6 Sigma", "Six Sigma Green Belt", "Six Sigma Black Belt", "Lean Six Sigma Green Belt", "Lean Six Sigma Black Belt"], "category": "methodology", "case_sensitive": false}
+{"name": "ITIL", "aliases": ["ITIL v4", "ITIL Foundation"], "category": "methodology", "case_sensitive": false}
+{"name": "PRINCE2", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "PMP", "aliases": ["Project Management Professional"], "category": "methodology", "case_sensitive": false}
+{"name": "CAPM", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Certified ScrumMaster", "aliases": ["Certified Scrum Master", "PSM", "Professional Scrum Master"], "category": "methodology", "case_sensitive": false}
+{"name": "CSPO", "aliases": ["Certified Scrum Product Owner", "PSPO"], "category": "methodology", "case_sensitive": false}
+{"name": "Design Thinking", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "OKRs", "aliases": ["OKR", "Objectives and Key Results"], "category": "methodology", "case_sensitive": false}
+{"name": "Sprint Planning", "aliases": ["Sprint Retrospectives", "Retrospectives", "Sprint Reviews"], "category": "methodology", "case_sensitive": false}
+{"name": "Pair Programming", "aliases": ["Mob Programming"], "category": "methodology", "case_sensitive": false}
+{"name": "Code Review", "aliases": ["Code Reviews", "Peer Code Review"], "category": "methodology", "case_sensitive": false}
+{"name": "Object-Oriented Programming", "aliases": ["OOP", "Object Oriented Programming", "Object-Oriented Design", "OOD", "Object Oriented Design"], "category": "methodology", "case_sensitive": false}
+{"name": "Functional Programming", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Design Patterns", "aliases": ["Software Design Patterns", "Gang of Four"], "category": "methodology", "case_sensitive": false}
+{"name": "SOLID Principles", "aliases": ["solid principles", "SOLID PRINCIPLES", "SOLID", "SOLID principles"], "category": "methodology", "case_sensitive": true}
+{"name": "Data Structures", "aliases": ["Data Structures and Algorithms", "DSA", "Data Structures & Algorithms", "Algorithms and Data Structures"], "category": "methodology", "case_sensitive": false}
+{"name": "Algorithms", "aliases": ["Algorithm Design"], "category": "methodology", "case_sensitive": false}
+{"name": "System Design", "aliases": ["Systems Design", "High-Level Design", "Low-Level Design", "HLD", "LLD"], "category": "methodology", "case_sensitive": false}
+{"name": "Distributed Systems", "aliases": ["Distributed Computing"], "category": "methodology", "case_sensitive": false}
+{"name": "Software Architecture", "aliases": ["Solution Architecture", "Solutions Architecture", "Systems Architecture"], "category": "methodology", "case_sensitive": false}
+{"name": "Domain-Driven Design", "aliases": ["DDD", "Domain Driven Design"], "category": "methodology", "case_sensitive": false}
+{"name": "Clean Architecture", "aliases": ["Hexagonal Architecture", "Clean Code"], "category": "methodology", "case_sensitive": false}
+{"name": "Multithreading", "aliases": ["Multi-threading", "Concurrency", "Concurrent Programming", "Parallel Programming", "Parallel Computing"], "category": "methodology", "case_sensitive": false}
+{"name": "Asynchronous Programming", "aliases": ["Async Programming", "async/await"], "category": "methodology", "case_sensitive": false}
+{"name": "Event Sourcing", "aliases": ["CQRS"], "category": "methodology", "case_sensitive": false}
+{"name": "Technical Writing", "aliases": ["Technical Documentation", "API Documentation"], "category": "methodology", "case_sensitive": false}
+{"name": "SDLC", "aliases": ["Software Development Life Cycle", "Software Development Lifecycle"], "category": "methodology", "case_sensitive": false}
+{"name": "Root Cause Analysis", "aliases": ["RCA"], "category": "methodology", "case_sensitive": false}
+{"name": "Kaizen", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Continuous Improvement", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Requirements Gathering", "aliases": ["Requirements Analysis", "Requirements Elicitation", "Requirement Gathering", "Requirements Engineering"], "category": "methodology", "case_sensitive": false}
+{"name": "User Stories", "aliases": ["User Story", "Acceptance Criteria"], "category": "methodology", "case_sensitive": false}
+{"name": "Backlog Management", "aliases": ["Backlog Grooming", "Backlog Refinement", "Backlog Prioritization"], "category": "methodology", "case_sensitive": false}
+{"name": "Debugging", "aliases": ["Troubleshooting"], "category": "methodology", "case_sensitive": false}
+{"name": "Performance Optimization", "aliases": ["Performance Tuning", "Code Optimization"], "category": "methodology", "case_sensitive": false}
+{"name": "Embedded Systems", "aliases": ["Embedded Software", "Embedded C", "Embedded Programming"], "category": "methodology", "case_sensitive": false}
+{"name": "Firmware Development", "aliases": ["Firmware"], "category": "methodology", "case_sensitive": false}
+{"name": "RTOS", "aliases": ["Real-Time Operating Systems", "FreeRTOS"], "category": "methodology", "case_sensitive": false}
+{"name": "IoT", "aliases": ["Internet of Things", "IIoT"], "category": "methodology", "case_sensitive": false}
+{"name": "Blockchain", "aliases": ["Blockchain Development", "Distributed Ledger"], "category": "methodology", "case_sensitive": false}
+{"name": "Smart Contracts", "aliases": ["Smart Contract"], "category": "methodology", "case_sensitive": false}
+{"name": "Web3", "aliases": ["Web 3.0"], "category": "methodology", "case_sensitive": false}
+{"name": "Ethereum", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Robotics", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "ROS", "aliases": ["Robot Operating System", "ROS2"], "category": "methodology", "case_sensitive": false}
+{"name": "PLC Programming", "aliases": ["PLC", "PLCs", "Programmable Logic Controllers"], "category": "methodology", "case_sensitive": false}
+{"name": "SCADA", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "CAD", "aliases": ["Computer-Aided Design", "computer-aided design", "COMPUTER-AIDED DESIGN", "Computer Aided Design", "computer aided design", "COMPUTER AIDED DESIGN", "CAD/CAM", "cad/cam"], "category": "methodology", "case_sensitive": true}
+{"name": "Game Development", "aliases": ["Game Design", "Gamedev"], "category": "methodology", "case_sensitive": false}
+{"name": "Virtual Reality", "aliases": ["VR", "AR/VR", "Augmented Reality", "XR", "Mixed Reality"], "category": "methodology", "case_sensitive": false}
+{"name": "Computer Graphics", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Compilers", "aliases": ["Compiler Design"], "category": "methodology", "case_sensitive": false}
+{"name": "Operating Systems", "aliases": ["OS Internals"], "category": "methodology", "case_sensitive": false}
+{"name": "Low-Latency Systems", "aliases": ["Low Latency", "High-Frequency Trading", "HFT"], "category": "methodology", "case_sensitive": false}
+{"name": "High Availability", "aliases": ["Fault Tolerance"], "category": "methodology", "case_sensitive": false}
+{"name": "Scalable Systems", "aliases": ["Horizontal Scaling", "Scalable Architecture"], "category": "methodology", "case_sensitive": false}
+{"name": "Linux Kernel", "aliases": ["Kernel Development"], "category": "methodology", "case_sensitive": false}
+{"name": "Signal Processing", "aliases": ["DSP", "Digital Signal Processing"], "category": "methodology", "case_sensitive": false}
+{"name": "Control Systems", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Numerical Methods", "aliases": ["Scientific Computing", "High Performance Computing", "HPC"], "category": "methodology", "case_sensitive": false}
+{"name": "Accessibility Testing", "aliases": [], "category": "methodology", "case_sensitive": false}
+{"name": "Internationalization", "aliases": ["i18n", "Localization", "l10n"], "category": "methodology", "case_sensitive": false}
+{"name": "Code Refactoring", "aliases": ["Refactoring"], "category": "methodology", "case_sensitive": false}
+{"name": "Legacy Modernization", "aliases": ["Legacy System Migration"], "category": "methodology", "case_sensitive": false}
+{"name": "Product Management", "aliases": ["Product Mgmt", "Product Ownership", "Product Lifecycle Management", "Product Lifecycle", "PLM"], "category": "business", "case_sensitive": false}
+{"name": "Product Strategy", "aliases": ["Product Vision"], "category": "business", "case_sensitive": false}
+{"name": "Product Roadmap", "aliases": ["Product Roadmaps", "Roadmapping", "Roadmap Planning", "Product Roadmapping"], "category": "business", "case_sensitive": false}
+{"name": "Product Marketing", "aliases": ["Product Positioning"], "category": "business", "case_sensitive": false}
+{"name": "Product Discovery", "aliases": ["Customer Discovery"], "category": "business", "case_sensitive": false}
+{"name": "Product-Led Growth", "aliases": ["PLG", "Product Led Growth"], "category": "business", "case_sensitive": false}
+{"name": "Go-to-Market Strategy", "aliases": ["Go-to-Market", "GTM Strategy", "Go To Market", "GTM Planning"], "category": "business", "case_sensitive": false}
+{"name": "Project Management", "aliases": ["Project Mgmt", "Project Planning", "Project Coordination"], "category": "business", "case_sensitive": false}
+{"name": "Program Management", "aliases": ["Programme Management", "Portfolio Management", "PMO"], "category": "business", "case_sensitive": false}
+{"name": "Stakeholder Management", "aliases": ["Stakeholder Engagement", "Stakeholder Communication", "Stakeholder Relations", "Managing Stakeholders", "Stakeholder Alignment"], "category": "business", "case_sensitive": false}
+{"name": "SEO", "aliases": ["Search Engine Optimization", "Search Engine Optimisation", "Technical SEO", "On-page SEO", "Off-page SEO", "Local SEO"], "category": "business", "case_sensitive": false}
+{"name": "SEM", "aliases": ["Search Engine Marketing", "Paid Search"], "category": "business", "case_sensitive": false}
+{"name": "PPC", "aliases": ["Pay-Per-Click", "Pay Per Click", "PPC Advertising", "PPC Campaigns"], "category": "business", "case_sensitive": false}
+{"name": "Digital Marketing", "aliases": ["Online Marketing", "Internet Marketing"], "category": "business", "case_sensitive": false}
+{"name": "Content Marketing", "aliases": ["Content Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Email Marketing", "aliases": ["Email Campaigns", "Lifecycle Marketing", "CRM Marketing"], "category": "business", "case_sensitive": false}
+{"name": "Social Media Marketing", "aliases": ["SMM", "Social Media Advertising"], "category": "business", "case_sensitive": false}
+{"name": "Social Media Management", "aliases": ["Social Media Strategy", "Community Management"], "category": "business", "case_sensitive": false}
+{"name": "Marketing Automation", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "Copywriting", "aliases": ["Copy Writing", "Ad Copy"], "category": "business", "case_sensitive": false}
+{"name": "Content Writing", "aliases": ["Content Creation", "Blogging", "Blog Writing"], "category": "business", "case_sensitive": false}
+{"name": "Growth Marketing", "aliases": ["Growth Hacking", "Growth Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Performance Marketing", "aliases": ["Paid Media", "Paid Social", "Paid Acquisition"], "category": "business", "case_sensitive": false}
+{"name": "Affiliate Marketing", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "Influencer Marketing", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "Brand Management", "aliases": ["Brand Strategy", "Brand Marketing"], "category": "business", "case_sensitive": false}
+{"name": "Market Research", "aliases": ["Market Analysis", "Marketing Research", "Market Sizing", "TAM Analysis"], "category": "business", "case_sensitive": false}
+{"name": "Competitive Analysis", "aliases": ["Competitor Analysis", "Competitive Intelligence", "Competitive Research"], "category": "business", "case_sensitive": false}
+{"name": "Business Analysis", "aliases": ["Business Analytics", "Business Requirements", "BRD"], "category": "business", "case_sensitive": false}
+{"name": "Business Development", "aliases": ["BizDev", "Biz Dev"], "category": "business", "case_sensitive": false}
+{"name": "B2B Sales", "aliases": ["B2B", "Enterprise Sales", "B2B SaaS Sales", "SaaS Sales"], "category": "business", "case_sensitive": false}
+{"name": "B2C Sales", "aliases": ["B2C", "Retail Sales"], "category": "business", "case_sensitive": false}
+{"name": "Inside Sales", "aliases": ["Outbound Sales", "Cold Calling", "Cold Outreach", "Prospecting"], "category": "business", "case_sensitive": false}
+{"name": "Account Management", "aliases": ["Key Account Management", "KAM", "Strategic Accounts"], "category": "business", "case_sensitive": false}
+{"name": "Lead Generation", "aliases": ["Lead Gen", "Demand Generation", "Demand Gen"], "category": "business", "case_sensitive": false}
+{"name": "CRM", "aliases": ["Customer Relationship Management", "CRM Systems", "CRM Software"], "category": "business", "case_sensitive": false}
+{"name": "Negotiation", "aliases": ["Negotiations", "Contract Negotiation", "Contract Negotiations", "Negotiation Skills"], "category": "business", "case_sensitive": false}
+{"name": "Customer Success", "aliases": ["Customer Success Management", "Client Success"], "category": "business", "case_sensitive": false}
+{"name": "Customer Service", "aliases": ["Customer Support", "Client Service", "Client Services", "Customer Care"], "category": "business", "case_sensitive": false}
+{"name": "Sales Strategy", "aliases": ["Sales Planning", "Sales Management"], "category": "business", "case_sensitive": false}
+{"name": "Sales Operations", "aliases": ["Sales Ops", "Revenue Operations", "RevOps"], "category": "business", "case_sensitive": false}
+{"name": "Pipeline Management", "aliases": ["Sales Pipeline", "Sales Pipeline Management"], "category": "business", "case_sensitive": false}
+{"name": "Solution Selling", "aliases": ["Consultative Selling", "Value Selling", "SPIN Selling", "MEDDIC", "MEDDPICC", "Challenger Sale"], "category": "business", "case_sensitive": false}
+{"name": "Financial Modeling", "aliases": ["Financial Modelling", "Financial Models", "3-Statement Modeling", "DCF Modeling", "DCF"], "category": "business", "case_sensitive": false}
+{"name": "Financial Analysis", "aliases": ["Financial Statement Analysis", "Financial Reporting"], "category": "business", "case_sensitive": false}
+{"name": "Budgeting", "aliases": ["Budget Management", "Budget Planning", "Budget Forecasting"], "category": "business", "case_sensitive": false}
+{"name": "FP&A", "aliases": ["Financial Planning and Analysis", "Financial Planning & Analysis", "Financial Planning"], "category": "business", "case_sensitive": false}
+{"name": "Accounting", "aliases": ["Financial Accounting", "Managerial Accounting", "Cost Accounting"], "category": "business", "case_sensitive": false}
+{"name": "Bookkeeping", "aliases": ["Book Keeping"], "category": "business", "case_sensitive": false}
+{"name": "Accounts Payable", "aliases": ["Accounts Receivable", "AP/AR", "Accounts Payable/Receivable"], "category": "business", "case_sensitive": false}
+{"name": "GAAP", "aliases": ["US GAAP", "U.S. GAAP"], "category": "business", "case_sensitive": false}
+{"name": "IFRS", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "Auditing", "aliases": ["Internal Audit", "External Audit", "Internal Auditing", "Financial Auditing"], "category": "business", "case_sensitive": false}
+{"name": "Tax Preparation", "aliases": ["Taxation", "Tax Planning", "Tax Compliance"], "category": "business", "case_sensitive": false}
+{"name": "Valuation", "aliases": ["Company Valuation", "Business Valuation"], "category": "business", "case_sensitive": false}
+{"name": "Due Diligence", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "M&A", "aliases": ["Mergers and Acquisitions", "Mergers & Acquisitions"], "category": "business", "case_sensitive": false}
+{"name": "Investment Analysis", "aliases": ["Investment Research", "Equity Research"], "category": "business", "case_sensitive": false}
+{"name": "Portfolio Analysis", "aliases": ["Asset Management", "Wealth Management"], "category": "business", "case_sensitive": false}
+{"name": "Risk Management", "aliases": ["Risk Assessment", "Risk Analysis", "Enterprise Risk Management", "ERM"], "category": "business", "case_sensitive": false}
+{"name": "Regulatory Compliance", "aliases": ["Compliance Management", "AML", "KYC", "Anti-Money Laundering"], "category": "business", "case_sensitive": false}
+{"name": "Supply Chain Management", "aliases": ["Supply Chain", "Supply Chain Operations", "Supply Chain Planning"], "category": "business", "case_sensitive": false}
+{"name": "Logistics", "aliases": ["Logistics Management", "Transportation Management"], "category": "business", "case_sensitive": false}
+{"name": "Procurement", "aliases": ["Purchasing", "Strategic Sourcing", "Sourcing Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Inventory Management", "aliases": ["Inventory Control", "Stock Management"], "category": "business", "case_sensitive": false}
+{"name": "Vendor Management", "aliases": ["Supplier Management", "Vendor Relations", "Supplier Relationship Management"], "category": "business", "case_sensitive": false}
+{"name": "Operations Management", "aliases": ["Business Operations", "Operations Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Process Improvement", "aliases": ["Process Optimization", "Business Process Improvement", "Process Re-engineering", "BPR"], "category": "business", "case_sensitive": false}
+{"name": "Business Process Modeling", "aliases": ["BPMN", "Process Mapping", "Business Process Management", "BPM"], "category": "business", "case_sensitive": false}
+{"name": "Change Management", "aliases": ["Organizational Change Management", "OCM", "Organizational Change"], "category": "business", "case_sensitive": false}
+{"name": "Strategic Planning", "aliases": ["Strategy Development", "Corporate Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Business Strategy", "aliases": ["Strategic Thinking", "Business Planning"], "category": "business", "case_sensitive": false}
+{"name": "Management Consulting", "aliases": ["Strategy Consulting"], "category": "business", "case_sensitive": false}
+{"name": "Recruiting", "aliases": ["Recruitment", "Talent Acquisition", "Technical Recruiting", "Full-Cycle Recruiting", "Full Cycle Recruiting"], "category": "business", "case_sensitive": false}
+{"name": "Talent Sourcing", "aliases": ["Candidate Sourcing", "Boolean Search"], "category": "business", "case_sensitive": false}
+{"name": "Employer Branding", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "HRIS", "aliases": ["Human Resources Information Systems"], "category": "business", "case_sensitive": false}
+{"name": "Payroll", "aliases": ["Payroll Processing", "Payroll Management"], "category": "business", "case_sensitive": false}
+{"name": "Employee Relations", "aliases": ["Labor Relations"], "category": "business", "case_sensitive": false}
+{"name": "Performance Management", "aliases": ["Performance Reviews", "Performance Appraisals"], "category": "business", "case_sensitive": false}
+{"name": "Compensation and Benefits", "aliases": ["Compensation & Benefits", "Total Rewards", "Benefits Administration"], "category": "business", "case_sensitive": false}
+{"name": "Training and Development", "aliases": ["Learning and Development", "L&D", "Training & Development", "Corporate Training"], "category": "business", "case_sensitive": false}
+{"name": "Employee Onboarding", "aliases": ["New Hire Onboarding"], "category": "business", "case_sensitive": false}
+{"name": "HR Management", "aliases": ["Human Resources", "HR Operations", "Human Resource Management", "HRM"], "category": "business", "case_sensitive": false}
+{"name": "Diversity and Inclusion", "aliases": ["DEI", "Diversity, Equity and Inclusion", "D&I"], "category": "business", "case_sensitive": false}
+{"name": "Public Speaking", "aliases": ["Presentation Skills", "Presentations"], "category": "business", "case_sensitive": false}
+{"name": "Team Leadership", "aliases": ["People Management", "Team Management", "Team Building", "Leading Teams"], "category": "business", "case_sensitive": false}
+{"name": "Mentoring", "aliases": ["Mentorship", "Coaching"], "category": "business", "case_sensitive": false}
+{"name": "Cross-Functional Collaboration", "aliases": ["Cross-Functional Leadership", "Cross-functional Teams", "Cross-Team Collaboration"], "category": "business", "case_sensitive": false}
+{"name": "Event Management", "aliases": ["Event Planning", "Event Coordination"], "category": "business", "case_sensitive": false}
+{"name": "Public Relations", "aliases": ["Media Relations", "Press Relations"], "category": "business", "case_sensitive": false}
+{"name": "Grant Writing", "aliases": ["Grant Management"], "category": "business", "case_sensitive": false}
+{"name": "Fundraising", "aliases": ["Donor Relations", "Capital Raising"], "category": "business", "case_sensitive": false}
+{"name": "Customer Experience", "aliases": ["CX", "Customer Experience Management"], "category": "business", "case_sensitive": false}
+{"name": "User Acquisition", "aliases": ["Customer Acquisition"], "category": "business", "case_sensitive": false}
+{"name": "Pricing Strategy", "aliases": ["Pricing Analysis", "Pricing Models", "Monetization Strategy"], "category": "business", "case_sensitive": false}
+{"name": "Marketing Analytics", "aliases": ["Marketing Strategy", "Marketing Planning"], "category": "business", "case_sensitive": false}
+{"name": "Web Analytics", "aliases": ["Digital Analytics"], "category": "business", "case_sensitive": false}
+{"name": "Conversion Rate Optimization", "aliases": ["Conversion Optimization", "Landing Page Optimization"], "category": "business", "case_sensitive": false}
+{"name": "Quality Control", "aliases": ["QC", "Quality Management", "Quality Management Systems", "QMS"], "category": "business", "case_sensitive": false}
+{"name": "ISO 9001", "aliases": ["ISO 9001:2015"], "category": "business", "case_sensitive": false}
+{"name": "Lean Manufacturing", "aliases": ["Manufacturing Processes"], "category": "business", "case_sensitive": false}
+{"name": "Production Planning", "aliases": ["Production Scheduling"], "category": "business", "case_sensitive": false}
+{"name": "CPA", "aliases": ["Certified Public Accountant"], "category": "business", "case_sensitive": false}
+{"name": "CFA", "aliases": ["Chartered Financial Analyst", "CFA Level I", "CFA Level II", "CFA Level III"], "category": "business", "case_sensitive": false}
+{"name": "Unit Economics", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "P&L Management", "aliases": ["P&L", "Profit and Loss", "Profit & Loss", "P&L Responsibility"], "category": "business", "case_sensitive": false}
+{"name": "Revenue Growth", "aliases": ["Revenue Generation"], "category": "business", "case_sensitive": false}
+{"name": "Partnerships", "aliases": ["Strategic Partnerships", "Partner Management", "Channel Partnerships", "Alliance Management"], "category": "business", "case_sensitive": false}
+{"name": "Contract Management", "aliases": ["Contract Administration"], "category": "business", "case_sensitive": false}
+{"name": "Customer Retention", "aliases": ["Retention Strategy", "Retention Marketing"], "category": "business", "case_sensitive": false}
+{"name": "Executive Communication", "aliases": ["Executive Presentations", "Board Presentations"], "category": "business", "case_sensitive": false}
+{"name": "Office Administration", "aliases": ["Administrative Support", "Office Management"], "category": "business", "case_sensitive": false}
+{"name": "Legal Research", "aliases": ["Contract Drafting", "Legal Writing"], "category": "business", "case_sensitive": false}
+{"name": "Healthcare Administration", "aliases": ["Medical Billing", "Medical Coding", "ICD-10"], "category": "business", "case_sensitive": false}
+{"name": "Electronic Health Records", "aliases": ["EHR", "Epic Systems", "Cerner"], "category": "business", "case_sensitive": false}
+{"name": "Clinical Research", "aliases": ["Clinical Trials", "GCP Guidelines"], "category": "business", "case_sensitive": false}
+{"name": "Real Estate", "aliases": ["Property Management"], "category": "business", "case_sensitive": false}
+{"name": "E-commerce", "aliases": ["Ecommerce"], "category": "business", "case_sensitive": false}
+{"name": "Retail Management", "aliases": ["Store Management", "Merchandising", "Visual Merchandising"], "category": "business", "case_sensitive": false}
+{"name": "Hospitality Management", "aliases": [], "category": "business", "case_sensitive": false}
+{"name": "Teaching", "aliases": ["Curriculum Development", "Instructional Design", "Lesson Planning"], "category": "business", "case_sensitive": false}

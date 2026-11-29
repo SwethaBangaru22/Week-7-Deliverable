@@ -1,0 +1,49 @@
+{
+  "id": "frontend_twocol",
+  "needs_ocr": false,
+  "name": "Priya Natarajan",
+  "email": "priya.n@example.com",
+  "phone": "415.555.0199",
+  "location": "Seattle, WA",
+  "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "GraphQL",
+    "Figma",
+    "Git"
+  ],
+  "experience": [
+    {
+      "title": "Frontend Engineer",
+      "company": "Lumen Health",
+      "start": "2021-01",
+      "end": null
+    },
+    {
+      "title": "UI Developer",
+      "company": "Cobalt Studio",
+      "start": "2018-01",
+      "end": "2020-12"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.A. Interaction Design",
+      "institution": "University of Oregon",
+      "year": "2018"
+    }
+  ],
+  "total_years": 8.9,
+  "sections_present": [
+    "header",
+    "summary",
+    "experience",
+    "education",
+    "skills"
+  ]
+}
