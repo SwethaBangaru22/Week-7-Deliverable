@@ -2,9 +2,18 @@
 
 ## Context
 W07 deliverable: an agentic hiring pipeline (the engine behind hrms.intelliforge.tech).
-Flow: **resume PDF → NER parse → pgvector fit score vs JD → Claude drafts personalised outreach → recruiter approves → SendGrid sends → candidate books a Google Calendar slot → record updated.** A Next.js 14 + Clerk recruiter dashboard (kanban, approve/reject, email preview) sits on top, and it deploys to Vercel. Target business impact: 40% higher interview show-up rate, which comes from fast personalised outreach, self-serve booking, and reminders.
+Flow: **resume PDF → NER parse → pgvector fit score vs JD → Claude drafts personalised outreach → recruiter approves → SendGrid sends → candidate books a Google Calendar slot → record updated.** A Next.js 16 (brief: 14; see progress log) + Clerk recruiter dashboard (kanban, approve/reject, email preview) sits on top, and it deploys to Vercel. Target business impact: 40% higher interview show-up rate, which comes from fast personalised outreach, self-serve booking, and reminders.
 
 The project folder holds only the `Problem Statement` file, so everything here is new.
+
+## Progress log
+- **Phase 1 (scaffold) is done.** The plan changed in three places during the build:
+  - **Next.js 16 + Clerk v7** replaces Next.js 14. Clerk v7 needs Next 15+, and middleware is now `proxy.ts`. The user approved this.
+  - **`cacheComponents` is off**, because every view is per-org.
+  - **Local dev uses PGlite + `@electric-sql/pglite-pgvector`**, an embedded Postgres, instead of the docker-compose Postgres, because Docker isn't installed. PGlite auto-migrates on first use; Neon is still the production database. The DB client picks Neon serverless, node-postgres, or PGlite from `DATABASE_URL`.
+  - `pipeline_events` gained `org_id` and `candidate_id`, so events from parsing (before an application exists) appear on the timeline.
+  - Local Inngest needs `INNGEST_DEV=1`, because v4 defaults to cloud mode.
+- **Verified:** tsc, eslint, 4 Vitest database tests (migrations, HNSW index, cosine ranking order, tenant dedupe, unique application), 5 parser pytest tests, and a live smoke test: `/api/health` reported the database and parser ok, a `swarm/ping` event made the heartbeat run Completed in the Inngest dev server, and `/jobs` redirected to sign-in.
 
 ## Key architecture decisions
 | Concern | Choice | Why |

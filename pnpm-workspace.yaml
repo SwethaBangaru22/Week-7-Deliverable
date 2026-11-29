@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+  esbuild: true
+  protobufjs: false

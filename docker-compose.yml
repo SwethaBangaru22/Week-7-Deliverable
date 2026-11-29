@@ -1,0 +1,34 @@
+# Optional local stack (needs Docker). Without Docker the web app uses embedded
+# PGlite and you run the parser with `uvicorn` directly; see README.
+#
+#   docker compose up -d
+#   DATABASE_URL=postgres://swarm:swarm@localhost:5432/swarm pnpm db:migrate
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: swarm
+      POSTGRES_PASSWORD: swarm
+      POSTGRES_DB: swarm
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U swarm -d swarm"]
+      interval: 5s
+      retries: 10
+
+  parser:
+    build: ./services/parser
+    environment:
+      PARSER_API_KEY: ${PARSER_API_KEY:-}
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      retries: 5
+
+volumes:
+  pgdata:

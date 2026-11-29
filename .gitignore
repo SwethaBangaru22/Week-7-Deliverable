@@ -4,6 +4,8 @@ node_modules/
 __pycache__/
 *.py[cod]
 .venv/
+*.egg-info/
+.pytest_cache/
 venv/
 
 # builds
@@ -28,3 +30,7 @@ coverage/
 Thumbs.db
 .vscode/
 .idea/
+
+# local runtime state
+.pglite/
+.clerk/

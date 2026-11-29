@@ -1,0 +1,17 @@
+{
+  "name": "recruiting-swarm",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "dev:inngest": "npx -y inngest-cli@latest dev -u http://localhost:3000/api/inngest --no-discovery",
+    "dev:parser": "node scripts/parser.mjs uvicorn app.main:app --reload --port 8000",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck",
+    "test": "pnpm --filter web test",
+    "db:generate": "pnpm --filter web db:generate",
+    "db:migrate": "pnpm --filter web db:migrate",
+    "test:parser": "node scripts/parser.mjs pytest"
+  }
+}

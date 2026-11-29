@@ -1,0 +1,28 @@
+[project]
+name = "recruiting-swarm-parser"
+version = "0.1.0"
+description = "Stateless resume parser + embedder for the Recruiting Swarm (spaCy/GLiNER NER, bge-small embeddings)."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.120",
+    "uvicorn[standard]>=0.38",
+    "pydantic-settings>=2.11",
+]
+
+[project.optional-dependencies]
+# Phase 2 adds the NLP stack: gliner, spacy, sentence-transformers, pymupdf, pdfplumber.
+dev = [
+    "pytest>=8.4",
+    "httpx2>=2.16",
+]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
